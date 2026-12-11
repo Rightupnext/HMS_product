@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+const path='web/src/features/ot/OTWorkspace.tsx';
+let source=fs.readFileSync(path,'utf8');
+source=source.replace('Input,Menu,Table,Tag','Input,Menu,Modal,Table,Tag');
+source=source.replace("import './ot.css';","import {PasswordReset} from '../account-settings/AccountSettings';\nimport './ot.css';");
+source=source.replace("[query,setQuery]=useState('');","[query,setQuery]=useState(''),[account,setAccount]=useState<'profile'|'password'|null>(null);");
+source=source.replace("label:'Profile'},{key:'password'","label:'Profile',onClick:()=>setAccount('profile')},{key:'password'");
+source=source.replace("label:'Change password'},{type:'divider'}","label:'Change password',onClick:()=>setAccount('password')},{type:'divider'}");
+source=source.replace('</main></div></div>',`</main><Modal open={account!==null} onCancel={()=>setAccount(null)} footer={null} title={account==='profile'?'OT profile':'Change password'}>{account==='profile'?<div className="ot-profile"><p><strong>Display name</strong> OT User</p><p><strong>Department</strong> Operation theatre</p><Button onClick={()=>setAccount('password')}>Change password</Button></div>:account==='password'?<PasswordReset email="" onBack={()=>setAccount('profile')}/>:null}</Modal></div></div>`);
+fs.writeFileSync(path,source);

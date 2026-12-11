@@ -1,0 +1,5 @@
+import {PrismaClient} from '@prisma/client';
+import {hashPassword} from '../dist/Auth/password.js';
+const db=new PrismaClient();
+try{const {HMS_ACCOUNT_EMAIL:raw,HMS_ACCOUNT_NAME:name,HMS_ACCOUNT_ROLE:role,HMS_ACCOUNT_PASSWORD:password}=process.env;const email=raw?.trim().toLowerCase();if(!email||!email.includes('@')||!name||!['doctor','front-office','nurse','pharmacy','billing','pricing','laboratory','ot','central-store','super-admin','management'].includes(role)||!password||password.length<12)throw Error('Set HMS_ACCOUNT_EMAIL, HMS_ACCOUNT_NAME, HMS_ACCOUNT_ROLE (doctor, front-office, nurse, pharmacy, billing, pricing or laboratory), and HMS_ACCOUNT_PASSWORD (12+ characters).');if(await db.account.findUnique({where:{email}}))throw Error('Account already exists. Provisioning does not overwrite existing accounts.');await db.account.create({data:{email,name,role,passwordHash:await hashPassword(password)}});console.log('Account created.');}catch(e){console.error(e.message);process.exitCode=1}finally{await db.$disconnect()}
+

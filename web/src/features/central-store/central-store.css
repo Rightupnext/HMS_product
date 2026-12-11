@@ -1,0 +1,164 @@
+/* Central store screens reuse the doctor workspace shell (app-shell, sidebar, topbar) and dashboard panels. */
+.central-store{--cs-line:#e2e9ef;--cs-ink:#22313f;--cs-text:#414e59;--cs-muted:#758490;--cs-head:#ecf2f6}
+.central-store .cs-stack{display:flex;flex-direction:column;gap:16px}
+.central-store .cs-caption{font-size:12px;color:var(--cs-muted);margin:0}
+.central-store .cs-card{border:1px solid var(--cs-line);border-radius:12px}
+.central-store .cs-card .ant-card-head{border-bottom-color:var(--cs-line);min-height:52px}
+.central-store .cs-card .ant-card-head-title{font-size:15px;font-weight:600;color:var(--cs-ink)}
+.central-store .cs-card>.ant-card-body>.cs-caption:first-child{margin-bottom:16px}
+
+/* Filters */
+.cs-filter-grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:14px 16px;align-items:end;margin-bottom:16px}
+.cs-movement-filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto}
+.cs-field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.cs-field label{font-size:12px;font-weight:500;color:var(--cs-text)}
+.cs-field .ant-select,.cs-field .ant-picker{width:100%}
+.cs-chip-row{margin-bottom:16px}
+.cs-chip-row .ant-btn{border-radius:8px}
+
+/* Tables */
+.central-store .cs-table .ant-table-thead>tr>th{background:var(--cs-head)!important;color:#506e87;font-weight:500;font-size:12px;white-space:nowrap}
+.central-store .cs-table .ant-table-tbody>tr>td{font-size:13px;color:var(--cs-text);padding-top:18px;padding-bottom:18px}
+.central-store .cs-table strong{color:var(--cs-ink);font-weight:500}
+.central-store .cs-table .ant-btn-link{padding:0;height:auto}
+.cs-cell-stack{display:flex;flex-direction:column;line-height:1.4}
+.cs-cell-stack small{font-size:11.5px;color:var(--cs-muted)}
+.central-store .ant-btn.cs-more{color:var(--cs-ink);font-size:16px}
+.cs-table-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:16px;font-size:12px;color:var(--cs-muted)}
+.cs-notes{display:flex;flex-direction:column;gap:8px;margin-top:18px}
+.cs-stack>.cs-notes{margin-top:0}
+.cs-notes p{font-size:12px;color:var(--cs-muted)}
+
+/* Detail cards */
+.central-store .cs-info-card .ant-card-body{background:#f8fbfd;border-radius:0 0 12px 12px}
+.central-store .cs-info-card .ant-descriptions-item-label{font-size:12px;color:var(--cs-muted)}
+.central-store .cs-info-card .ant-descriptions-item-content{font-size:14px;color:var(--cs-ink);font-weight:500}
+.central-store .cs-info-card .ant-descriptions-row>td{padding-bottom:14px}
+.cs-modal-note{margin-top:14px!important}
+.cs-empty-title{font-size:15px;color:var(--cs-ink);margin-bottom:6px}
+
+/* Dashboard additions */
+.cs-dashboard .ant-btn.fo-quick-button{gap:8px}
+.cs-levels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.cs-dashboard .ant-btn.cs-level{height:auto;display:flex;flex-direction:column;align-items:stretch;gap:6px;padding:12px 14px;background:#fff;border:1px solid var(--fo-line);border-radius:4px;box-shadow:none;text-align:left}
+.cs-dashboard .ant-btn.cs-level:hover{border-color:#b0c3d2}
+.cs-level-head{display:flex;justify-content:space-between;align-items:baseline;font-size:11.5px;font-weight:500;color:var(--fo-ink)}
+.cs-level-head strong{font-size:16px;font-weight:600}
+.cs-level .ant-progress{margin:0}
+.cs-dashboard .ant-btn.cs-attention-item{align-items:flex-start;gap:12px}
+.cs-attention-item>.anticon{color:#c2414b;font-size:15px;margin-top:2px}
+.cs-attention-text{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
+.cs-attention-text b{font-size:12px;font-weight:600;color:var(--fo-ink)}
+.cs-attention-text span{font-size:11px;color:var(--fo-muted)}
+.cs-attention-action{font-size:10.5px;font-weight:600;color:var(--purple);white-space:nowrap;display:flex;align-items:center;gap:3px;margin-top:2px}
+
+@media (max-width:900px){.cs-filter-grid,.cs-movement-filters{grid-template-columns:minmax(0,1fr)}.cs-levels{grid-template-columns:minmax(0,1fr)}}
+
+/* Department indents */
+.cs-indent-filters{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1fr)}
+.cs-link-actions .ant-btn-link{padding:0 6px 0 0;height:auto}
+.cs-form-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 16px}
+.cs-form-grid-2{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:14px}
+.cs-form-grid .cs-field .ant-input[readonly]{background:#f4f7fa;color:var(--cs-text)}
+.cs-form-hint{margin-top:10px!important}
+.cs-form-row{margin-top:14px}
+.cs-form-alert{margin-bottom:16px}
+.cs-form-alert ul{margin:0;padding-left:18px}
+.central-store .cs-edit-table .ant-table-tbody>tr>td{padding-top:12px;padding-bottom:12px}
+.cs-table-note{margin-top:14px!important;display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.cs-confirm-card{max-width:560px}
+.cs-confirm-title{font-size:20px;font-weight:600;color:var(--cs-ink);margin-bottom:8px}
+.cs-confirm-text{font-size:13px;color:var(--cs-text);margin:14px 0}
+.cs-confirm-card .ant-space{margin-top:8px}
+@media (max-width:1100px){.cs-indent-filters,.cs-form-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.cs-indent-filters,.cs-form-grid,.cs-form-grid-2{grid-template-columns:minmax(0,1fr)}}
+
+/* Purchase management */
+.cs-filter-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cs-form-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cs-form-grid-5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.cs-form-grid-3+.cs-form-grid-2{margin-top:14px}
+.cs-span-2{grid-column:span 2}
+.cs-form-grid .ant-picker{width:100%}
+.cs-list-caption{margin-bottom:12px!important}
+.central-store .ant-btn.cs-inline-link{padding:0;height:auto;align-self:flex-start;margin-top:4px}
+.cs-upload{display:flex;align-items:center;gap:10px;min-height:40px;flex-wrap:wrap}
+.central-store .cs-kv-card .ant-descriptions-item-label{width:240px;font-size:12px;color:var(--cs-muted)}
+.central-store .cs-kv-card .ant-descriptions-item-content{font-size:13px;color:var(--cs-ink);font-weight:500}
+.central-store .cs-kv-card .ant-descriptions-row>td{padding-bottom:8px}
+.cs-confirm-list{margin:12px 0 4px}
+.cs-confirm-list .ant-descriptions-item-label{width:220px;color:var(--cs-muted)}
+.cs-confirm-list .ant-descriptions-item-content{color:var(--cs-ink);font-weight:500}
+.cs-confirm-card .cs-caption+.cs-caption{margin-top:6px}
+@media (max-width:1200px){.cs-form-grid-5{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:900px){.cs-filter-3,.cs-form-grid-3,.cs-form-grid-5{grid-template-columns:repeat(2,minmax(0,1fr))}.central-store .cs-kv-card .ant-descriptions-item-label{width:auto}}
+@media (max-width:640px){.cs-filter-3,.cs-form-grid-3,.cs-form-grid-5{grid-template-columns:minmax(0,1fr)}.cs-span-2{grid-column:auto}}
+
+/* Stock transactions */
+.cs-no-top{margin-top:0!important}
+.cs-modal-summary p{margin:4px 0}
+
+/* Goods receipt notes */
+.cs-section-title{font-size:14px;font-weight:600;color:var(--cs-ink);margin:20px 0 12px}
+.cs-status-line{font-size:15px;font-weight:600;color:var(--cs-ink);margin:0 0 4px}
+.cs-status-sub{font-size:13px;font-weight:600;color:var(--cs-text);margin:-4px 0 14px}
+.cs-error-text{color:#c2414b!important}
+.cs-inline-pair{display:grid;grid-template-columns:96px minmax(0,1fr);gap:6px}
+.cs-add-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:end}
+.cs-disclosure>.ant-btn{min-width:240px;justify-content:space-between}
+.cs-disclosure-body{margin-top:12px;padding:14px;border:1px solid var(--cs-line);border-radius:10px;background:#fff}
+.cs-confirm-wide{max-width:760px}
+.cs-create-grn .cs-choice{border:1px solid var(--cs-line);border-radius:10px;padding:16px;margin:14px 0}
+.cs-create-grn .cs-choice h3{display:flex;align-items:center;gap:8px;font-size:14px;margin-bottom:8px;color:var(--cs-ink)}
+.cs-create-grn .cs-choice p{font-size:12.5px;color:var(--cs-text);margin-bottom:12px}
+.cs-grn-doc{background:#fff;border:1px solid var(--cs-line);border-radius:4px;padding:28px 32px;color:#222;font-size:11.5px;max-width:1000px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:14px;min-height:640px}
+.cs-grn-doc header{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.cs-doc-brand{display:flex;gap:12px;align-items:flex-start}
+.cs-doc-logo{width:44px;height:44px;border:1px solid #bbb;display:grid;place-items:center;font-size:10px;color:#777}
+.cs-doc-brand strong,.cs-doc-title strong{display:block;font-size:16px;font-weight:600}
+.cs-doc-brand small,.cs-doc-title small{display:block;font-size:10.5px;color:#555}
+.cs-doc-title small{font-weight:600;color:#333}
+.cs-doc-banner{background:#eee;border:1px solid #ccc;padding:6px 10px;font-weight:700;font-size:11px;letter-spacing:.3px}
+.cs-doc-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 18px}
+.cs-doc-totals{grid-template-columns:repeat(4,minmax(0,1fr))}
+.cs-doc-fields b{display:block;font-weight:600;font-size:10.5px}
+.cs-doc-fields span{font-size:10.5px;color:#444}
+.cs-grn-doc table{width:100%;border-collapse:collapse;font-size:10.5px}
+.cs-grn-doc th{background:#f0f0f0;text-align:left;font-weight:600;padding:7px 6px;border-bottom:1px solid #ccc}
+.cs-grn-doc td{padding:9px 6px;border-bottom:1px solid #e5e5e5;vertical-align:top}
+.cs-doc-strong{font-weight:700;font-size:10.5px}
+.cs-doc-small{font-size:10.5px;color:#555}
+.cs-grn-doc footer{margin-top:auto;display:flex;gap:60px;font-size:10px;color:#666}
+@media (max-width:900px){.cs-doc-fields,.cs-doc-totals{grid-template-columns:repeat(2,minmax(0,1fr))}.cs-grn-doc{padding:18px;overflow-x:auto}.cs-add-row{grid-template-columns:minmax(0,1fr)}}
+/* Print GRN prints only the document. */
+@media print{body *{visibility:hidden}.cs-print-area,.cs-print-area *{visibility:visible}.cs-print-area{position:absolute;inset:0 auto auto 0;border:0;max-width:none;min-height:0}}
+
+/* Disabled primary buttons keep a readable white label on the faded purple fill. */
+.central-store .ant-btn-primary:disabled,.central-store .ant-btn-primary.ant-btn-disabled{background:#94b2cb;border-color:#94b2cb;color:#fff}
+.central-store .ant-btn-primary:disabled .anticon{color:#fff}
+.cs-loading{display:flex;flex-direction:column;align-items:center;gap:12px;padding:80px 0;color:var(--cs-muted)}
+
+/* Store reports */
+.cs-report-choice .ant-card-body{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.cs-report-choice h3{font-size:14px;font-weight:600;color:var(--cs-ink);margin-bottom:4px}
+.cs-report-summary{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+.cs-report-summary .cs-caption+.cs-caption{margin-top:4px}
+.central-store .ant-btn-link.cs-underline{padding:0;height:auto;text-decoration:underline}
+.cs-bars{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+.cs-bar-row{display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:16px;align-items:center;font-size:12.5px;color:var(--cs-text)}
+.cs-bar-track{height:12px;background:#e3ecf3;border-radius:3px;overflow:hidden}
+.cs-bar-fill{height:100%;background:#5c819f}
+.cs-doc-report-title{font-size:14px!important;margin-top:2px}
+.cs-report-doc{min-height:720px}
+@media (max-width:640px){.cs-bar-row{grid-template-columns:minmax(0,1fr)}}
+.cs-span-all{grid-column:1/-1}
+.cs-dialog-note{background:#f1f6fb;border:1px solid var(--cs-line);border-radius:8px;padding:12px 14px;font-size:13px;color:var(--cs-text)}
+/* Shared interaction and responsive spacing. */
+.central-store .cs-card{transition:box-shadow .18s ease,border-color .18s ease}
+.central-store .cs-card:hover{border-color:#b3cadc;box-shadow:0 6px 20px #1a6fb50b}
+.central-store .cs-field .ant-input,.central-store .cs-field .ant-select-selector{font-size:14px}
+.central-store .ant-btn:not(:disabled):hover{border-color:#1a6fb5;color:#1a6fb5;background:#eaf3fb}
+.central-store .ant-btn-primary:not(:disabled):hover{background:#0f5a96;color:#fff;border-color:#0f5a96}
+.central-store .main-shell,.central-store main{min-width:0}
+@media(max-width:640px){.central-store .cs-filter-grid{grid-template-columns:minmax(0,1fr)}.central-store .ant-card-body{padding:16px}.central-store .top-profile>span:not(.avatar){display:none}}
+@media(prefers-reduced-motion:reduce){.central-store .cs-card{transition:none}}

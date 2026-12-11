@@ -1,0 +1,1971 @@
+{
+ "categories": [
+  {
+   "id": "CAT-001",
+   "name": "Consumables",
+   "description": "Routine disposable medical and surgical supplies.",
+   "active": true,
+   "createdBy": "Store Administrator",
+   "createdAt": "2026-10-01T09:00",
+   "updatedBy": "Store Manager",
+   "updatedAt": "2026-10-28T10:00"
+  },
+  {
+   "id": "CAT-002",
+   "name": "IV Supplies",
+   "description": "Intravenous fluids and related supplies.",
+   "active": true,
+   "createdBy": "Store Administrator",
+   "createdAt": "2026-10-01T09:00",
+   "updatedBy": "Store Manager",
+   "updatedAt": "2026-10-28T10:00"
+  },
+  {
+   "id": "CAT-003",
+   "name": "Stationery",
+   "description": "Paper and approved office supplies.",
+   "active": true,
+   "createdBy": "Store Administrator",
+   "createdAt": "2026-10-01T09:00",
+   "updatedBy": "Store Manager",
+   "updatedAt": "2026-10-28T10:00"
+  },
+  {
+   "id": "CAT-004",
+   "name": "Dressings",
+   "description": "Wound-care and dressing supplies.",
+   "active": true,
+   "createdBy": "Store Administrator",
+   "createdAt": "2026-10-01T09:00",
+   "updatedBy": "Store Manager",
+   "updatedAt": "2026-10-28T10:00"
+  },
+  {
+   "id": "CAT-005",
+   "name": "General Supplies",
+   "description": "Other approved general store items.",
+   "active": true,
+   "createdBy": "Store Administrator",
+   "createdAt": "2026-10-01T09:00",
+   "updatedBy": "Store Manager",
+   "updatedAt": "2026-10-28T10:00"
+  }
+ ],
+ "items": [
+  {
+   "id": "ST-001",
+   "name": "10 ml Syringes",
+   "category": "Consumables",
+   "unit": "Packs",
+   "minimum": 40,
+   "reorder": 60,
+   "location": "Central Store",
+   "batchTracked": true,
+   "expiryTracked": true,
+   "type": "Medical Consumable",
+   "description": "10 ml syringes maintained and issued in packs.",
+   "remarks": "Preserve existing batch and transaction references.",
+   "active": true,
+   "createdBy": "Store Administrator",
+   "createdAt": "2026-10-01T09:00",
+   "updatedBy": "Store Manager",
+   "updatedAt": "2026-10-28T10:00"
+  },
+  {
+   "id": "ST-002",
+   "name": "Normal Saline 500 ml",
+   "category": "IV Supplies",
+   "unit": "Bottles",
+   "minimum": 20,
+   "reorder": 40,
+   "location": "Central Store",
+   "batchTracked": true,
+   "expiryTracked": true,
+   "type": "Medical Consumable",
+   "description": "Normal saline 500 ml IV bottles.",
+   "active": true,
+   "createdBy": "Store Administrator",
+   "createdAt": "2026-10-01T09:00",
+   "updatedBy": "Store Manager",
+   "updatedAt": "2026-10-28T10:00"
+  },
+  {
+   "id": "ST-003",
+   "name": "Surgical Gloves",
+   "category": "Consumables",
+   "unit": "Boxes",
+   "minimum": 50,
+   "reorder": 75,
+   "location": "Central Store",
+   "batchTracked": true,
+   "expiryTracked": true,
+   "type": "Surgical Supply",
+   "description": "Disposable surgical gloves, boxed.",
+   "active": true,
+   "createdBy": "Store Administrator",
+   "createdAt": "2026-10-01T09:00",
+   "updatedBy": "Store Manager",
+   "updatedAt": "2026-10-28T10:00"
+  },
+  {
+   "id": "ST-004",
+   "name": "A4 Copy Paper",
+   "category": "Stationery",
+   "unit": "Reams",
+   "minimum": 20,
+   "reorder": 30,
+   "location": "Central Store",
+   "batchTracked": false,
+   "stockWithoutBatch": 80,
+   "expiryTracked": false,
+   "type": "General Supply",
+   "description": "A4 copy paper for records and printing.",
+   "active": true,
+   "createdBy": "Store Administrator",
+   "createdAt": "2026-10-01T09:00",
+   "updatedBy": "Store Manager",
+   "updatedAt": "2026-10-28T10:00"
+  },
+  {
+   "id": "ST-005",
+   "name": "Sterile Gauze",
+   "category": "Dressings",
+   "unit": "Packs",
+   "minimum": 15,
+   "reorder": 25,
+   "location": "Central Store",
+   "batchTracked": true,
+   "expiryTracked": true,
+   "type": "Medical Consumable",
+   "description": "Sterile gauze packs for dressings.",
+   "active": true,
+   "createdBy": "Store Administrator",
+   "createdAt": "2026-10-01T09:00",
+   "updatedBy": "Store Manager",
+   "updatedAt": "2026-10-28T10:00"
+  },
+  {
+   "id": "ST-006",
+   "name": "Plastic Measuring Jug",
+   "category": "General Supplies",
+   "unit": "Pieces",
+   "minimum": 0,
+   "reorder": 0,
+   "location": "Central Store",
+   "batchTracked": false,
+   "stockWithoutBatch": 0,
+   "expiryTracked": false,
+   "type": "General Supply",
+   "description": "Reusable plastic measuring jug.",
+   "active": true,
+   "createdBy": "Store Administrator",
+   "createdAt": "2026-10-01T09:00",
+   "updatedBy": "Store Manager",
+   "updatedAt": "2026-10-28T10:00"
+  }
+ ],
+ "batches": [
+  {
+   "id": "SY-026",
+   "itemId": "ST-001",
+   "received": 100,
+   "accepted": 100,
+   "available": 25,
+   "expiry": "2028-03-31",
+   "supplier": "MedSupply Distributors · Demo",
+   "grn": "GRN-2026-0048",
+   "grnPosted": "2026-10-24",
+   "location": "Central Store"
+  },
+  {
+   "id": "NS-118",
+   "itemId": "ST-002",
+   "received": 60,
+   "accepted": 60,
+   "available": 0,
+   "expiry": "2027-08-31",
+   "supplier": "HealthCare Suppliers · Demo",
+   "grn": "GRN-2026-0031",
+   "grnPosted": "2026-08-12",
+   "location": "Central Store"
+  },
+  {
+   "id": "SG-024",
+   "itemId": "ST-003",
+   "received": 150,
+   "accepted": 150,
+   "available": 120,
+   "expiry": "2026-11-15",
+   "supplier": "HealthCare Suppliers · Demo",
+   "grn": "GRN-2026-0042",
+   "grnPosted": "2026-09-20",
+   "location": "Central Store"
+  },
+  {
+   "id": "GZ-011",
+   "itemId": "ST-005",
+   "received": 40,
+   "accepted": 40,
+   "available": 10,
+   "expiry": "2026-09-30",
+   "supplier": "MedSupply Distributors · Demo",
+   "grn": "GRN-2026-0019",
+   "grnPosted": "2026-06-04",
+   "location": "Central Store"
+  }
+ ],
+ "movements": [
+  {
+   "id": "MV-0",
+   "no": "MOV-2026-0301",
+   "batch": "SG-024",
+   "expiry": "2026-11-15",
+   "location": "Central Store",
+   "itemId": "ST-003",
+   "at": "2026-10-23T09:00",
+   "type": "Stock Receipt (GRN)",
+   "reference": "GRN-2026-0047",
+   "qtyIn": 125,
+   "qtyOut": 0,
+   "balance": 125,
+   "by": "R. Meena",
+   "source": "HealthCare Suppliers · Demo · Batch SG-024",
+   "remarks": "125 boxes accepted and posted from the confirmed GRN."
+  },
+  {
+   "id": "MV-1",
+   "no": "MOV-2026-0299",
+   "batch": "SY-026",
+   "expiry": "2028-03-31",
+   "location": "Central Store",
+   "itemId": "ST-001",
+   "at": "2026-10-24T09:00",
+   "type": "Stock Receipt (GRN)",
+   "reference": "GRN-2026-0048",
+   "qtyIn": 100,
+   "qtyOut": 0,
+   "balance": 100,
+   "by": "Store Manager",
+   "source": "MedSupply Distributors · Demo · Batch SY-026",
+   "remarks": "Received and accepted in full."
+  },
+  {
+   "id": "MV-2",
+   "no": "MOV-2026-0307",
+   "batch": "SY-026",
+   "location": "Central Store",
+   "sourceRef": "IND-2026-0142",
+   "itemId": "ST-001",
+   "at": "2026-10-25T10:00",
+   "type": "Stock Issue",
+   "reference": "ISS-2026-0118",
+   "qtyIn": 0,
+   "qtyOut": 80,
+   "balance": 20,
+   "by": "Store Manager",
+   "source": "ICU · Issue against approved department indents",
+   "remarks": "Issued against approved indent."
+  },
+  {
+   "id": "MV-4",
+   "no": "MOV-2026-0308",
+   "batch": "SG-024",
+   "location": "Central Store",
+   "sourceRef": "IND-2026-0142",
+   "itemId": "ST-003",
+   "at": "2026-10-25T10:00",
+   "type": "Stock Issue",
+   "reference": "ISS-2026-0118",
+   "qtyIn": 0,
+   "qtyOut": 10,
+   "balance": 115,
+   "by": "Store Manager",
+   "source": "ICU · Indent IND-2026-0142 · Batch SG-024",
+   "remarks": "10 boxes issued against the approved indent."
+  },
+  {
+   "id": "MV-3",
+   "no": "MOV-2026-0310",
+   "batch": "SY-026",
+   "location": "Central Store",
+   "sourceRef": "ISS-2026-0117",
+   "itemId": "ST-001",
+   "at": "2026-10-26T14:00",
+   "type": "Issue Return",
+   "reference": "IRT-2026-0019",
+   "qtyIn": 5,
+   "qtyOut": 0,
+   "balance": 25,
+   "by": "Store Manager",
+   "source": "General Ward · Return against ISS-2026-0117",
+   "remarks": "Inspected and confirmed unused packs."
+  },
+  {
+   "id": "MV-5",
+   "no": "MOV-2026-0313",
+   "batch": "SG-025",
+   "expiry": "2027-11-30",
+   "location": "Central Store",
+   "sourceRef": "PO-2026-0087",
+   "itemId": "ST-003",
+   "at": "2026-10-27T11:00",
+   "type": "Stock Receipt (GRN)",
+   "reference": "GRN-2026-0049",
+   "qtyIn": 5,
+   "qtyOut": 0,
+   "balance": 120,
+   "by": "Store Manager",
+   "source": "MedSupply Distributors · Demo · Batch SG-025",
+   "remarks": "5 boxes accepted and posted from the confirmed GRN. No rejected goods included."
+  }
+ ],
+ "vendors": [
+  {
+   "description": "Hospital consumables supplier.",
+   "altPhone": "",
+   "website": "",
+   "address1": "24 Nehru Street",
+   "address2": "Ram Nagar",
+   "state": "Tamil Nadu",
+   "postal": "641009",
+   "country": "India",
+   "gstin": "",
+   "pan": "",
+   "paymentTerms": "Not configured",
+   "remarks": "Use the existing vendor record for future purchases.",
+   "createdBy": "Store Administrator",
+   "createdAt": "2026-10-01T09:00",
+   "updatedBy": "Store Manager",
+   "updatedAt": "2026-10-28T10:00",
+   "id": "VEN-001",
+   "name": "MedSupply Distributors",
+   "type": "Medical Supplies",
+   "contact": "Kavitha Menon",
+   "phone": "9876504201",
+   "email": "orders@medsupply.example",
+   "city": "Coimbatore",
+   "active": true
+  },
+  {
+   "description": "General hospital supplies and IV fluids.",
+   "altPhone": "",
+   "website": "",
+   "address1": "",
+   "address2": "",
+   "state": "Tamil Nadu",
+   "postal": "",
+   "country": "India",
+   "gstin": "",
+   "pan": "",
+   "paymentTerms": "Not configured",
+   "remarks": "",
+   "createdBy": "Store Administrator",
+   "createdAt": "2026-10-01T09:00",
+   "updatedBy": "Store Manager",
+   "updatedAt": "2026-10-28T10:00",
+   "id": "VEN-002",
+   "name": "HealthCare Suppliers",
+   "type": "General Supplies",
+   "contact": "Arun Nair",
+   "phone": "9876504202",
+   "email": "store@healthcare.example",
+   "city": "Coimbatore",
+   "active": true
+  },
+  {
+   "description": "Stationery and office supplies.",
+   "altPhone": "",
+   "website": "",
+   "address1": "",
+   "address2": "",
+   "state": "Tamil Nadu",
+   "postal": "",
+   "country": "India",
+   "gstin": "",
+   "pan": "",
+   "paymentTerms": "Not configured",
+   "remarks": "",
+   "createdBy": "Store Administrator",
+   "createdAt": "2026-10-01T09:00",
+   "updatedBy": "Store Manager",
+   "updatedAt": "2026-10-28T10:00",
+   "id": "VEN-003",
+   "name": "CareBridge Office Supplies",
+   "type": "General Supplies",
+   "contact": "Meena Rao",
+   "phone": "9876504203",
+   "email": "sales@carebridge.example",
+   "city": "Salem",
+   "active": false
+  },
+  {
+   "description": "Surgical gloves and theatre consumables.",
+   "altPhone": "",
+   "website": "",
+   "address1": "",
+   "address2": "",
+   "state": "Tamil Nadu",
+   "postal": "",
+   "country": "India",
+   "gstin": "",
+   "pan": "",
+   "paymentTerms": "Not configured",
+   "remarks": "",
+   "createdBy": "Store Administrator",
+   "createdAt": "2026-10-01T09:00",
+   "updatedBy": "Store Manager",
+   "updatedAt": "2026-10-28T10:00",
+   "id": "VEN-004",
+   "name": "Vertex Surgical Traders",
+   "type": "Surgical Supplies",
+   "contact": "S. Prakash",
+   "phone": "9876504204",
+   "email": "orders@vertex.example",
+   "city": "Erode",
+   "active": true
+  }
+ ],
+ "locations": [
+  {
+   "description": "Main receiving and issue store.",
+   "room": "CS-01",
+   "notes": "Hospital Central Store receiving area.",
+   "parent": "",
+   "storage": "Follow each item's approved storage requirements.",
+   "restrictions": "Authorized store staff only.",
+   "createdBy": "Store Administrator",
+   "createdAt": "2026-10-01T09:00",
+   "updatedBy": "Store Manager",
+   "updatedAt": "2026-10-28T10:00",
+   "id": "LOC-001",
+   "name": "Central Store",
+   "type": "Central Store",
+   "building": "Block A",
+   "floor": "Ground",
+   "active": true
+  },
+  {
+   "description": "Overflow storage for bulk consumables.",
+   "room": "",
+   "notes": "",
+   "parent": "",
+   "storage": "",
+   "restrictions": "",
+   "createdBy": "Store Administrator",
+   "createdAt": "2026-10-01T09:00",
+   "updatedBy": "Store Manager",
+   "updatedAt": "2026-10-28T10:00",
+   "id": "LOC-002",
+   "name": "Bulk Supplies Room",
+   "type": "Storage Room",
+   "building": "Block A",
+   "floor": "Ground",
+   "active": true
+  },
+  {
+   "description": "Former stationery archive.",
+   "room": "",
+   "notes": "",
+   "parent": "",
+   "storage": "",
+   "restrictions": "",
+   "createdBy": "Store Administrator",
+   "createdAt": "2026-10-01T09:00",
+   "updatedBy": "Store Manager",
+   "updatedAt": "2026-10-28T10:00",
+   "id": "LOC-003",
+   "name": "Archive Store",
+   "type": "Storage Room",
+   "building": "Block C",
+   "floor": "Ground",
+   "active": false
+  }
+ ],
+ "indents": [
+  {
+   "id": "IND-2026-0145",
+   "date": "2026-10-28",
+   "department": "ICU",
+   "requestedBy": "ICU Staff · Demo",
+   "priority": "Emergency",
+   "requiredBy": "2026-10-28",
+   "status": "Under Review",
+   "purpose": "Emergency replenishment for ICU.",
+   "items": [
+    {
+     "itemId": "ST-002",
+     "requested": 20,
+     "remarks": "Emergency stock"
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-28T07:40",
+     "activity": "Created / Draft saved",
+     "staff": "ICU Staff · Demo",
+     "details": "Draft saved; no stock reserved."
+    },
+    {
+     "at": "2026-10-28T07:45",
+     "activity": "Submitted",
+     "staff": "ICU Staff · Demo",
+     "details": "Request sent to Central Store review."
+    },
+    {
+     "at": "2026-10-28T08:10",
+     "activity": "Under Review",
+     "staff": "Store Manager · Demo",
+     "details": "Review started; awaiting stock availability."
+    }
+   ]
+  },
+  {
+   "id": "IND-2026-0144",
+   "date": "2026-10-28",
+   "department": "Laboratory",
+   "requestedBy": "Store Manager",
+   "priority": "Normal",
+   "requiredBy": "2026-10-30",
+   "status": "Draft",
+   "purpose": "Routine laboratory supplies.",
+   "items": [
+    {
+     "itemId": "ST-004",
+     "requested": 5,
+     "remarks": "Laboratory records"
+    },
+    {
+     "itemId": "ST-003",
+     "requested": 8,
+     "remarks": "Routine use"
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-28T09:15",
+     "activity": "Created / Draft saved",
+     "staff": "Store Manager",
+     "details": "Draft saved; no stock reserved."
+    }
+   ]
+  },
+  {
+   "id": "IND-2026-0143",
+   "date": "2026-10-28",
+   "department": "General Ward",
+   "requestedBy": "Ward Staff · Demo",
+   "priority": "Urgent",
+   "requiredBy": "2026-10-29",
+   "status": "Submitted",
+   "purpose": "Ward consumables for the week.",
+   "items": [
+    {
+     "itemId": "ST-001",
+     "requested": 20,
+     "remarks": "Ward round use"
+    },
+    {
+     "itemId": "ST-005",
+     "requested": 10,
+     "remarks": "Dressing changes"
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-28T08:30",
+     "activity": "Created / Draft saved",
+     "staff": "Ward Staff · Demo",
+     "details": "Draft saved; no stock reserved."
+    },
+    {
+     "at": "2026-10-28T08:40",
+     "activity": "Submitted",
+     "staff": "Ward Staff · Demo",
+     "details": "Request sent to Central Store review."
+    }
+   ]
+  },
+  {
+   "id": "IND-2026-0142",
+   "date": "2026-10-24",
+   "department": "ICU",
+   "requestedBy": "ICU Staff · Demo",
+   "priority": "Urgent",
+   "requiredBy": "2026-10-25",
+   "status": "Partially Issued",
+   "purpose": "Routine ICU consumable replenishment.",
+   "linkedIssue": "ISS-2026-0118 · Confirmed 25 Oct 2026",
+   "items": [
+    {
+     "itemId": "ST-001",
+     "requested": 40,
+     "remarks": "",
+     "approved": 30,
+     "issued": 20
+    },
+    {
+     "itemId": "ST-003",
+     "requested": 10,
+     "remarks": "",
+     "approved": 10,
+     "issued": 10
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-24T08:00",
+     "activity": "Created / Draft saved",
+     "staff": "ICU Staff · Demo",
+     "details": "Draft saved; no stock reserved."
+    },
+    {
+     "at": "2026-10-24T08:20",
+     "activity": "Submitted",
+     "staff": "ICU Staff · Demo",
+     "details": "Request sent to Central Store review."
+    },
+    {
+     "at": "2026-10-24T11:00",
+     "activity": "Reviewed / Approved",
+     "staff": "Store Manager · Demo",
+     "details": "Syringes approved 30 of 40; gloves approved 10 of 10."
+    },
+    {
+     "at": "2026-10-25T10:00",
+     "activity": "Partially Issued",
+     "staff": "Store Manager · Demo",
+     "details": "Confirmed issue: 20 packs and 10 boxes. 10 approved packs remain."
+    }
+   ]
+  },
+  {
+   "id": "IND-2026-0141",
+   "date": "2026-10-24",
+   "department": "Operation Theatre",
+   "requestedBy": "OT Staff · Demo",
+   "priority": "Normal",
+   "requiredBy": "2026-10-26",
+   "status": "Rejected",
+   "purpose": "Additional theatre gloves.",
+   "items": [
+    {
+     "itemId": "ST-003",
+     "requested": 60,
+     "remarks": "Theatre list"
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-24T09:00",
+     "activity": "Created / Draft saved",
+     "staff": "OT Staff · Demo",
+     "details": "Draft saved; no stock reserved."
+    },
+    {
+     "at": "2026-10-24T09:10",
+     "activity": "Submitted",
+     "staff": "OT Staff · Demo",
+     "details": "Request sent to Central Store review."
+    },
+    {
+     "at": "2026-10-24T12:00",
+     "activity": "Rejected",
+     "staff": "Store Manager · Demo",
+     "details": "Quantity exceeds approved theatre allocation."
+    }
+   ]
+  },
+  {
+   "id": "IND-2026-0140",
+   "date": "2026-10-24",
+   "department": "Pharmacy",
+   "requestedBy": "Pharmacy Staff · Demo",
+   "priority": "Normal",
+   "requiredBy": "2026-10-26",
+   "status": "Cancelled",
+   "purpose": "Stationery for dispensing counter.",
+   "items": [
+    {
+     "itemId": "ST-004",
+     "requested": 10,
+     "remarks": "Counter use"
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-24T09:30",
+     "activity": "Created / Draft saved",
+     "staff": "Pharmacy Staff · Demo",
+     "details": "Draft saved; no stock reserved."
+    },
+    {
+     "at": "2026-10-24T09:35",
+     "activity": "Submitted",
+     "staff": "Pharmacy Staff · Demo",
+     "details": "Request sent to Central Store review."
+    },
+    {
+     "at": "2026-10-24T10:30",
+     "activity": "Cancelled",
+     "staff": "Pharmacy Staff · Demo",
+     "details": "Cancelled by requester before review."
+    }
+   ]
+  },
+  {
+   "id": "IND-2026-0139",
+   "date": "2026-10-24",
+   "department": "General Ward",
+   "requestedBy": "Ward Staff · Demo",
+   "priority": "Normal",
+   "requiredBy": "2026-10-25",
+   "status": "Approved",
+   "purpose": "Ward dressing supplies.",
+   "items": [
+    {
+     "itemId": "ST-005",
+     "requested": 10,
+     "remarks": "Dressing changes",
+     "approved": 10,
+     "issued": 0
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-24T10:00",
+     "activity": "Created / Draft saved",
+     "staff": "Ward Staff · Demo",
+     "details": "Draft saved; no stock reserved."
+    },
+    {
+     "at": "2026-10-24T10:05",
+     "activity": "Submitted",
+     "staff": "Ward Staff · Demo",
+     "details": "Request sent to Central Store review."
+    },
+    {
+     "at": "2026-10-24T13:00",
+     "activity": "Reviewed / Approved",
+     "staff": "Store Manager · Demo",
+     "details": "Gauze approved 10 of 10; awaiting stock issue."
+    }
+   ]
+  },
+  {
+   "id": "IND-2026-0138",
+   "date": "2026-10-24",
+   "department": "Operation Theatre",
+   "requestedBy": "OT Staff · Demo",
+   "priority": "Normal",
+   "requiredBy": "2026-10-25",
+   "status": "Issued",
+   "purpose": "Theatre consumables.",
+   "items": [
+    {
+     "itemId": "ST-001",
+     "requested": 10,
+     "remarks": "",
+     "approved": 10,
+     "issued": 10
+    },
+    {
+     "itemId": "ST-003",
+     "requested": 5,
+     "remarks": "",
+     "approved": 5,
+     "issued": 5
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-24T07:30",
+     "activity": "Created / Draft saved",
+     "staff": "OT Staff · Demo",
+     "details": "Draft saved; no stock reserved."
+    },
+    {
+     "at": "2026-10-24T07:35",
+     "activity": "Submitted",
+     "staff": "OT Staff · Demo",
+     "details": "Request sent to Central Store review."
+    },
+    {
+     "at": "2026-10-24T09:00",
+     "activity": "Reviewed / Approved",
+     "staff": "Store Manager · Demo",
+     "details": "All requested quantities approved."
+    },
+    {
+     "at": "2026-10-24T11:30",
+     "activity": "Issued",
+     "staff": "Store Manager · Demo",
+     "details": "Confirmed issue of all approved quantities."
+    }
+   ]
+  },
+  {
+   "id": "IND-2026-0137",
+   "date": "2026-10-23",
+   "department": "General Ward",
+   "requestedBy": "Ward Staff · Demo",
+   "priority": "Normal",
+   "requiredBy": "2026-10-24",
+   "status": "Issued",
+   "purpose": "Ward syringe supply.",
+   "linkedIssue": "ISS-2026-0117 · Confirmed 24 Oct 2026",
+   "items": [
+    {
+     "itemId": "ST-001",
+     "requested": 10,
+     "remarks": "Ward round use",
+     "approved": 10,
+     "issued": 10
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-23T09:00",
+     "activity": "Created / Draft saved",
+     "staff": "Ward Staff · Demo",
+     "details": "Draft saved; no stock reserved."
+    },
+    {
+     "at": "2026-10-23T09:10",
+     "activity": "Submitted",
+     "staff": "Ward Staff · Demo",
+     "details": "Request sent to Central Store review."
+    },
+    {
+     "at": "2026-10-23T12:00",
+     "activity": "Reviewed / Approved",
+     "staff": "Store Manager · Demo",
+     "details": "Syringes approved 10 of 10."
+    },
+    {
+     "at": "2026-10-24T15:00",
+     "activity": "Issued",
+     "staff": "R. Meena",
+     "details": "Confirmed issue ISS-2026-0117: 10 packs."
+    }
+   ]
+  },
+  {
+   "id": "IND-2026-0136",
+   "date": "2026-10-22",
+   "department": "Laboratory",
+   "requestedBy": "Laboratory Staff · Demo",
+   "priority": "Normal",
+   "requiredBy": "2026-10-24",
+   "status": "Approved",
+   "purpose": "Laboratory record stationery.",
+   "items": [
+    {
+     "itemId": "ST-004",
+     "requested": 5,
+     "remarks": "Laboratory records",
+     "approved": 5,
+     "issued": 0
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-22T10:00",
+     "activity": "Created / Draft saved",
+     "staff": "Laboratory Staff · Demo",
+     "details": "Draft saved; no stock reserved."
+    },
+    {
+     "at": "2026-10-22T10:05",
+     "activity": "Submitted",
+     "staff": "Laboratory Staff · Demo",
+     "details": "Request sent to Central Store review."
+    },
+    {
+     "at": "2026-10-22T14:00",
+     "activity": "Reviewed / Approved",
+     "staff": "Store Manager · Demo",
+     "details": "Copy paper approved 5 of 5. Draft issue ISS-2026-0116 later cancelled."
+    }
+   ]
+  }
+ ],
+ "prs": [
+  {
+   "id": "PR-2026-0094",
+   "date": "2026-10-28",
+   "requiredBy": "2026-10-30",
+   "requestedBy": "Store Manager",
+   "priority": "Urgent",
+   "source": "Low Stock",
+   "remarks": "Replenish consumables after stock and department review.",
+   "status": "Approved",
+   "review": "Approved · Store Manager · 28 Oct 2026, 11:00 · Demo",
+   "items": [
+    {
+     "itemId": "ST-001",
+     "requested": 100,
+     "approved": 100,
+     "unitCost": 20,
+     "remarks": "Replenishment"
+    },
+    {
+     "itemId": "ST-003",
+     "requested": 20,
+     "approved": 20,
+     "unitCost": 300,
+     "remarks": "Department demand"
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-28T09:00",
+     "activity": "Draft saved",
+     "staff": "Store Manager",
+     "details": "Request created; stock unchanged."
+    },
+    {
+     "at": "2026-10-28T09:20",
+     "activity": "Submitted",
+     "staff": "Store Manager",
+     "details": "Sent for review."
+    },
+    {
+     "at": "2026-10-28T11:00",
+     "activity": "Approved",
+     "staff": "Store Manager",
+     "details": "100 packs and 20 boxes approved."
+    }
+   ]
+  },
+  {
+   "id": "PR-2026-0093",
+   "date": "2026-10-28",
+   "requiredBy": "2026-10-31",
+   "requestedBy": "Store Manager",
+   "priority": "Normal",
+   "source": "Manual Request",
+   "remarks": "Dressing stock for next week.",
+   "status": "Draft",
+   "items": [
+    {
+     "itemId": "ST-005",
+     "requested": 25,
+     "remarks": "Replace expired batch"
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-28T10:10",
+     "activity": "Draft saved",
+     "staff": "Store Manager",
+     "details": "Request created; stock unchanged."
+    }
+   ]
+  },
+  {
+   "id": "PR-2026-0092",
+   "date": "2026-10-28",
+   "requiredBy": "2026-10-30",
+   "requestedBy": "Store Manager",
+   "priority": "Urgent",
+   "source": "Department Requirement",
+   "remarks": "ICU and ward requirement review.",
+   "status": "Submitted",
+   "items": [
+    {
+     "itemId": "ST-002",
+     "requested": 40,
+     "unitCost": 35,
+     "remarks": "Out of stock"
+    },
+    {
+     "itemId": "ST-001",
+     "requested": 50,
+     "unitCost": 20,
+     "remarks": "Ward demand"
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-28T08:30",
+     "activity": "Draft saved",
+     "staff": "Store Manager",
+     "details": "Request created; stock unchanged."
+    },
+    {
+     "at": "2026-10-28T08:45",
+     "activity": "Submitted",
+     "staff": "Store Manager",
+     "details": "Sent for review."
+    }
+   ]
+  },
+  {
+   "id": "PR-2026-0091",
+   "date": "2026-10-25",
+   "requiredBy": "2026-10-30",
+   "requestedBy": "Store Manager",
+   "priority": "Urgent",
+   "source": "Low Stock",
+   "remarks": "Replenish syringes and gloves.",
+   "status": "Converted to PO",
+   "linkedPo": "PO-2026-0087",
+   "review": "Approved · Store Manager · 25 Oct 2026, 15:00 · Demo",
+   "items": [
+    {
+     "itemId": "ST-001",
+     "requested": 100,
+     "approved": 100,
+     "unitCost": 20,
+     "remarks": "Replenishment"
+    },
+    {
+     "itemId": "ST-003",
+     "requested": 20,
+     "approved": 20,
+     "unitCost": 300,
+     "remarks": "Replenishment"
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-25T10:00",
+     "activity": "Draft saved",
+     "staff": "Store Manager",
+     "details": "Request created; stock unchanged."
+    },
+    {
+     "at": "2026-10-25T10:20",
+     "activity": "Submitted",
+     "staff": "Store Manager",
+     "details": "Sent for review."
+    },
+    {
+     "at": "2026-10-25T15:00",
+     "activity": "Approved",
+     "staff": "Store Manager",
+     "details": "100 packs and 20 boxes approved."
+    },
+    {
+     "at": "2026-10-26T09:30",
+     "activity": "Converted to PO",
+     "staff": "Store Manager",
+     "details": "Linked to PO-2026-0087."
+    }
+   ]
+  },
+  {
+   "id": "PR-2026-0090",
+   "date": "2026-10-25",
+   "requiredBy": "2026-10-28",
+   "requestedBy": "Store Manager",
+   "priority": "Normal",
+   "source": "Low Stock",
+   "remarks": "Normal saline replenishment.",
+   "status": "Converted to PO",
+   "linkedPo": "PO-2026-0088",
+   "review": "Approved · Store Manager · 25 Oct 2026, 12:00 · Demo",
+   "items": [
+    {
+     "itemId": "ST-002",
+     "requested": 40,
+     "approved": 40,
+     "unitCost": 35,
+     "remarks": "Replenishment"
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-25T09:00",
+     "activity": "Draft saved",
+     "staff": "Store Manager",
+     "details": "Request created; stock unchanged."
+    },
+    {
+     "at": "2026-10-25T09:10",
+     "activity": "Submitted",
+     "staff": "Store Manager",
+     "details": "Sent for review."
+    },
+    {
+     "at": "2026-10-25T12:00",
+     "activity": "Approved",
+     "staff": "Store Manager",
+     "details": "40 bottles approved."
+    },
+    {
+     "at": "2026-10-25T14:00",
+     "activity": "Converted to PO",
+     "staff": "Store Manager",
+     "details": "Linked to PO-2026-0088."
+    }
+   ]
+  },
+  {
+   "id": "PR-2026-0089",
+   "date": "2026-10-25",
+   "requiredBy": "2026-10-29",
+   "requestedBy": "Store Manager",
+   "priority": "Normal",
+   "source": "Manual Request",
+   "remarks": "Additional copy paper.",
+   "status": "Rejected",
+   "review": "Rejected · Store Manager · 25 Oct 2026, 16:00 · Demo",
+   "items": [
+    {
+     "itemId": "ST-004",
+     "requested": 50,
+     "unitCost": 250,
+     "remarks": "Office use"
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-25T11:00",
+     "activity": "Draft saved",
+     "staff": "Store Manager",
+     "details": "Request created; stock unchanged."
+    },
+    {
+     "at": "2026-10-25T11:05",
+     "activity": "Submitted",
+     "staff": "Store Manager",
+     "details": "Sent for review."
+    },
+    {
+     "at": "2026-10-25T16:00",
+     "activity": "Rejected",
+     "staff": "Store Manager",
+     "details": "Current stock is above reorder level."
+    }
+   ]
+  }
+ ],
+ "pos": [
+  {
+   "id": "PO-2026-0090",
+   "date": "2026-10-28",
+   "vendor": "HealthCare Suppliers",
+   "expected": "2026-11-02",
+   "location": "Central Store",
+   "paymentTerms": "Not configured",
+   "notes": "Manual order for stationery.",
+   "status": "Pending Approval",
+   "items": [
+    {
+     "itemId": "ST-004",
+     "ordered": 50,
+     "unitPrice": 250,
+     "discount": 0,
+     "taxPct": 5
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-28T10:30",
+     "activity": "Draft saved",
+     "staff": "Store Manager",
+     "details": "Manual PO created."
+    },
+    {
+     "at": "2026-10-28T10:40",
+     "activity": "Submitted for approval",
+     "staff": "Store Manager",
+     "details": "Awaiting authorised approval."
+    }
+   ]
+  },
+  {
+   "id": "PO-2026-0089",
+   "date": "2026-10-28",
+   "vendor": "MedSupply Distributors",
+   "expected": "2026-10-31",
+   "location": "Central Store",
+   "paymentTerms": "Not configured",
+   "notes": "Replace expired gauze batch.",
+   "status": "Draft",
+   "items": [
+    {
+     "itemId": "ST-005",
+     "ordered": 30,
+     "unitPrice": 45,
+     "discount": 0,
+     "taxPct": 5
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-28T10:00",
+     "activity": "Draft saved",
+     "staff": "Store Manager",
+     "details": "Manual PO created."
+    }
+   ]
+  },
+  {
+   "id": "PO-2026-0088",
+   "date": "2026-10-25",
+   "vendor": "HealthCare Suppliers",
+   "linkedPr": "PR-2026-0090",
+   "expected": "2026-10-28",
+   "location": "Central Store",
+   "paymentTerms": "Not configured",
+   "notes": "Deliver normal saline to Central Store.",
+   "status": "Sent to Vendor",
+   "items": [
+    {
+     "itemId": "ST-002",
+     "ordered": 40,
+     "unitPrice": 35,
+     "discount": 0,
+     "taxPct": 5
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-25T14:00",
+     "activity": "PO approved",
+     "staff": "Store Manager",
+     "details": "Authorized approval recorded."
+    },
+    {
+     "at": "2026-10-25T14:30",
+     "activity": "Sent to Vendor",
+     "staff": "Store Manager",
+     "details": "Order history retained."
+    }
+   ]
+  },
+  {
+   "id": "PO-2026-0087",
+   "date": "2026-10-26",
+   "vendor": "MedSupply Distributors",
+   "linkedPr": "PR-2026-0091",
+   "expected": "2026-10-30",
+   "location": "Central Store",
+   "paymentTerms": "Not configured",
+   "notes": "Deliver approved consumables to Central Store.",
+   "status": "Sent to Vendor",
+   "items": [
+    {
+     "itemId": "ST-001",
+     "ordered": 100,
+     "unitPrice": 20,
+     "discount": 0,
+     "taxPct": 5
+    },
+    {
+     "itemId": "ST-003",
+     "ordered": 20,
+     "unitPrice": 300,
+     "discount": 0,
+     "taxPct": 5
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-26T10:00",
+     "activity": "PO approved",
+     "staff": "Store Manager",
+     "details": "Authorized approval recorded."
+    },
+    {
+     "at": "2026-10-26T10:30",
+     "activity": "Sent to Vendor",
+     "staff": "Store Manager",
+     "details": "Order history retained."
+    },
+    {
+     "at": "2026-10-27T11:00",
+     "activity": "Partial receipt posted",
+     "staff": "Store Manager",
+     "details": "GRN-2026-0049; 30 packs and 5 boxes accepted."
+    },
+    {
+     "at": "2026-10-28T09:00",
+     "activity": "Delivery recorded",
+     "staff": "Store Manager",
+     "details": "GRN-2026-0054 awaiting verification."
+    }
+   ]
+  }
+ ],
+ "grns": [
+  {
+   "store": "Central Store",
+   "location": "LOC-001 · Central Store",
+   "invoiceNo": "",
+   "invoiceDate": "",
+   "receivedBy": "Store Manager",
+   "remarks": "Emergency stationery for records room.",
+   "verificationRemarks": "",
+   "qtyCheck": "Review required",
+   "policyCheck": "Confirm configured requirements",
+   "id": "GRN-2026-0055",
+   "type": "Direct GRN",
+   "at": "2026-10-28T16:20",
+   "vendor": "HealthCare Suppliers",
+   "challan": "DC-HC-0055",
+   "challanDate": "2026-10-28",
+   "createdAt": "2026-10-28T16:20",
+   "directReason": "Approved Emergency Purchase",
+   "authRef": "EXC-2026-0007 · recorded approval (demo)",
+   "authDocs": "emergency-authorisation.pdf",
+   "status": "Submitted",
+   "lines": [
+    {
+     "batch": "",
+     "free": 0,
+     "mfg": "",
+     "expiry": "",
+     "storage": "LOC-001",
+     "remarks": "Outer wrap intact",
+     "notes": "",
+     "itemId": "ST-004",
+     "delivered": 5
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-28T16:20",
+     "activity": "Delivery recorded",
+     "staff": "Store Manager",
+     "details": "None · submitted for verification"
+    }
+   ]
+  },
+  {
+   "store": "Central Store",
+   "location": "LOC-001 · Central Store",
+   "invoiceNo": "",
+   "invoiceDate": "",
+   "receivedBy": "Store Manager",
+   "remarks": "Partial delivery; inspect all quantities and batches.",
+   "verificationRemarks": "",
+   "qtyCheck": "Review required",
+   "policyCheck": "Confirm configured requirements",
+   "id": "GRN-2026-0054",
+   "type": "Against PO",
+   "at": "2026-10-28T09:00",
+   "poId": "PO-2026-0087",
+   "vendor": "MedSupply Distributors",
+   "challan": "DC-MS-0054",
+   "challanDate": "2026-10-28",
+   "createdAt": "2026-10-28T09:00",
+   "status": "Under Verification",
+   "lines": [
+    {
+     "batch": "SY-027",
+     "free": 0,
+     "mfg": "",
+     "expiry": "2028-03-31",
+     "storage": "LOC-001",
+     "remarks": "Inspect packaging",
+     "notes": "Damaged pack rejected; 1 pack held for packaging review.",
+     "itemId": "ST-001",
+     "delivered": 30,
+     "accepted": 28,
+     "rejected": 1,
+     "quarantined": 1
+    },
+    {
+     "batch": "SY-028",
+     "free": 0,
+     "mfg": "",
+     "expiry": "2028-04-30",
+     "storage": "LOC-001",
+     "remarks": "Inspect packaging",
+     "notes": "Torn packs rejected; 1 pack held pending inspection.",
+     "itemId": "ST-001",
+     "delivered": 20,
+     "accepted": 17,
+     "rejected": 2,
+     "quarantined": 1
+    },
+    {
+     "batch": "SG-025",
+     "free": 0,
+     "mfg": "",
+     "expiry": "2027-11-30",
+     "storage": "LOC-001",
+     "remarks": "",
+     "notes": "Packaging intact.",
+     "itemId": "ST-003",
+     "delivered": 10,
+     "accepted": 10,
+     "rejected": 0,
+     "quarantined": 0
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-28T09:00",
+     "activity": "Delivery recorded",
+     "staff": "Store Manager",
+     "details": "None · submitted for verification"
+    },
+    {
+     "at": "2026-10-28T10:30",
+     "activity": "Inspection saved",
+     "staff": "Store Manager",
+     "details": "None · under verification"
+    }
+   ]
+  },
+  {
+   "store": "Central Store",
+   "location": "LOC-001 · Central Store",
+   "invoiceNo": "",
+   "invoiceDate": "",
+   "receivedBy": "Store Manager",
+   "remarks": "Second saline delivery; count pending.",
+   "verificationRemarks": "",
+   "qtyCheck": "Review required",
+   "policyCheck": "Confirm configured requirements",
+   "id": "GRN-2026-0052",
+   "type": "Against PO",
+   "at": "2026-10-28T11:30",
+   "poId": "PO-2026-0088",
+   "vendor": "HealthCare Suppliers",
+   "challan": "DC-HC-0052",
+   "challanDate": "2026-10-28",
+   "createdAt": "2026-10-28T11:30",
+   "status": "Draft",
+   "lines": [
+    {
+     "batch": "",
+     "free": 0,
+     "mfg": "",
+     "expiry": "",
+     "storage": "LOC-001",
+     "remarks": "",
+     "notes": "",
+     "itemId": "ST-002",
+     "delivered": 20
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-28T11:30",
+     "activity": "Draft saved",
+     "staff": "Store Manager",
+     "details": "None · draft receipt"
+    }
+   ]
+  },
+  {
+   "store": "Central Store",
+   "location": "LOC-001 · Central Store",
+   "invoiceNo": "",
+   "invoiceDate": "",
+   "receivedBy": "Store Manager",
+   "remarks": "Saline delivery received at dock.",
+   "verificationRemarks": "",
+   "qtyCheck": "Review required",
+   "policyCheck": "Confirm configured requirements",
+   "id": "GRN-2026-0051",
+   "type": "Against PO",
+   "at": "2026-10-28T10:15",
+   "poId": "PO-2026-0088",
+   "vendor": "HealthCare Suppliers",
+   "challan": "DC-HC-0051",
+   "challanDate": "2026-10-28",
+   "createdAt": "2026-10-28T10:15",
+   "status": "Submitted",
+   "lines": [
+    {
+     "batch": "NS-121",
+     "free": 0,
+     "mfg": "",
+     "expiry": "2028-06-30",
+     "storage": "LOC-001",
+     "remarks": "",
+     "notes": "",
+     "itemId": "ST-002",
+     "delivered": 20
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-28T10:15",
+     "activity": "Delivery recorded",
+     "staff": "Store Manager",
+     "details": "None · submitted for verification"
+    }
+   ]
+  },
+  {
+   "store": "Central Store",
+   "location": "LOC-001 · Central Store",
+   "invoiceNo": "",
+   "invoiceDate": "",
+   "receivedBy": "Store Manager",
+   "remarks": "First partial delivery.",
+   "verificationRemarks": "Quantities, batches and expiry verified.",
+   "qtyCheck": "Checked",
+   "policyCheck": "Confirmed",
+   "id": "GRN-2026-0049",
+   "type": "Against PO",
+   "at": "2026-10-27T10:30",
+   "poId": "PO-2026-0087",
+   "vendor": "MedSupply Distributors",
+   "challan": "DC-MS-0049",
+   "challanDate": "2026-10-27",
+   "createdAt": "2026-10-27T10:30",
+   "status": "Posted",
+   "verifiedBy": "R. Meena",
+   "verifiedAt": "2026-10-27T10:50",
+   "postedBy": "Store Manager",
+   "postedAt": "2026-10-27T11:00",
+   "lines": [
+    {
+     "batch": "SY-025",
+     "free": 0,
+     "mfg": "",
+     "expiry": "2028-01-31",
+     "storage": "LOC-001",
+     "remarks": "",
+     "notes": "Packaging intact.",
+     "itemId": "ST-001",
+     "delivered": 30,
+     "accepted": 30,
+     "rejected": 0,
+     "quarantined": 0
+    },
+    {
+     "batch": "SG-023",
+     "free": 0,
+     "mfg": "",
+     "expiry": "2027-06-30",
+     "storage": "LOC-001",
+     "remarks": "",
+     "notes": "Packaging intact.",
+     "itemId": "ST-003",
+     "delivered": 5,
+     "accepted": 5,
+     "rejected": 0,
+     "quarantined": 0
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-27T10:30",
+     "activity": "Delivery recorded",
+     "staff": "Store Manager",
+     "details": "None · submitted for verification"
+    },
+    {
+     "at": "2026-10-27T10:50",
+     "activity": "Verified",
+     "staff": "R. Meena",
+     "details": "None · pending approval"
+    },
+    {
+     "at": "2026-10-27T11:00",
+     "activity": "Posted",
+     "staff": "Store Manager",
+     "details": "30 packs + 5 boxes added"
+    }
+   ]
+  }
+ ],
+ "issues": [
+  {
+   "id": "ISS-2026-0121",
+   "indentId": "IND-2026-0142",
+   "department": "ICU",
+   "requestedBy": "ICU Nurse In-charge",
+   "date": "2026-10-28",
+   "time": "09:40",
+   "issuedBy": "Store Manager",
+   "status": "Draft",
+   "remarks": "Complete remaining approved syringe quantity for ICU.",
+   "lines": [
+    {
+     "itemId": "ST-001",
+     "batch": "SY-026",
+     "qty": 10
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-28T09:40",
+     "activity": "Draft saved",
+     "staff": "Store Manager",
+     "details": "No inventory effect"
+    }
+   ]
+  },
+  {
+   "id": "ISS-2026-0118",
+   "indentId": "IND-2026-0142",
+   "department": "ICU",
+   "requestedBy": "ICU Nurse In-charge",
+   "date": "2026-10-25",
+   "time": "10:00",
+   "issuedBy": "Store Manager",
+   "status": "Partially Issued",
+   "remarks": "Partial fulfilment; remaining syringes may be issued in a new linked transaction.",
+   "lines": [
+    {
+     "itemId": "ST-001",
+     "batch": "SY-026",
+     "qty": 20,
+     "approved": 30,
+     "previous": 0
+    },
+    {
+     "itemId": "ST-003",
+     "batch": "SG-024",
+     "qty": 10,
+     "approved": 10,
+     "previous": 0
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-25T09:30",
+     "activity": "Draft saved",
+     "staff": "Store Manager",
+     "details": "No inventory effect"
+    },
+    {
+     "at": "2026-10-25T10:00",
+     "activity": "Issue confirmed",
+     "staff": "Store Manager",
+     "details": "20 packs + 10 boxes issued; batch ledger references retained"
+    }
+   ]
+  },
+  {
+   "id": "ISS-2026-0117",
+   "indentId": "IND-2026-0137",
+   "department": "General Ward",
+   "requestedBy": "Ward Staff · Demo",
+   "date": "2026-10-24",
+   "time": "15:00",
+   "issuedBy": "R. Meena",
+   "status": "Issued",
+   "remarks": "Ward syringe supply.",
+   "lines": [
+    {
+     "itemId": "ST-001",
+     "batch": "SY-026",
+     "qty": 10,
+     "approved": 10,
+     "previous": 0
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-24T14:40",
+     "activity": "Draft saved",
+     "staff": "R. Meena",
+     "details": "No inventory effect"
+    },
+    {
+     "at": "2026-10-24T15:00",
+     "activity": "Issue confirmed",
+     "staff": "R. Meena",
+     "details": "10 packs issued; batch ledger references retained"
+    }
+   ]
+  },
+  {
+   "id": "ISS-2026-0116",
+   "indentId": "IND-2026-0136",
+   "department": "Laboratory",
+   "requestedBy": "Laboratory Staff · Demo",
+   "date": "2026-10-23",
+   "time": "11:00",
+   "issuedBy": "R. Meena",
+   "status": "Cancelled",
+   "remarks": "Cancelled before confirmation; requirement withdrawn.",
+   "lines": [
+    {
+     "itemId": "ST-004",
+     "batch": "",
+     "qty": 5
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-23T10:30",
+     "activity": "Draft saved",
+     "staff": "R. Meena",
+     "details": "No inventory effect"
+    },
+    {
+     "at": "2026-10-23T11:00",
+     "activity": "Draft cancelled",
+     "staff": "R. Meena",
+     "details": "No inventory effect"
+    }
+   ]
+  }
+ ],
+ "returns": [
+  {
+   "id": "IRT-2026-0021",
+   "issueId": "ISS-2026-0118",
+   "department": "ICU",
+   "date": "2026-10-28",
+   "time": "12:10",
+   "returnedBy": "ICU Nurse In-charge",
+   "receivedBy": "Store Manager",
+   "status": "Draft",
+   "remarks": "Unused gloves from ICU trolley.",
+   "verificationNotes": "",
+   "lines": [
+    {
+     "itemId": "ST-003",
+     "batch": "SG-024",
+     "qty": 2,
+     "allocations": [
+      {
+       "condition": "Good",
+       "qty": 2,
+       "reason": "Unused gloves",
+       "remarks": "Boxes unopened"
+      }
+     ]
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-28T12:10",
+     "activity": "Draft saved",
+     "staff": "Store Manager",
+     "details": "None; draft return"
+    }
+   ]
+  },
+  {
+   "id": "IRT-2026-0020",
+   "issueId": "ISS-2026-0118",
+   "department": "ICU",
+   "date": "2026-10-28",
+   "time": "11:30",
+   "returnedBy": "ICU Nurse In-charge",
+   "receivedBy": "Store Manager",
+   "status": "Pending Verification",
+   "remarks": "Inspect returned packs before deciding whether they are usable.",
+   "verificationNotes": "",
+   "lines": [
+    {
+     "itemId": "ST-001",
+     "batch": "SY-026",
+     "qty": 3,
+     "allocations": [
+      {
+       "condition": "Good",
+       "qty": 2,
+       "reason": "Unused supplies",
+       "remarks": "Sealed packs; subject to inspection"
+      },
+      {
+       "condition": "Damaged",
+       "qty": 1,
+       "reason": "Damaged packaging",
+       "remarks": "Keep separate from usable stock"
+      }
+     ]
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-28T11:30",
+     "activity": "Return submitted",
+     "staff": "Store Manager",
+     "details": "None; pending inspection"
+    }
+   ]
+  },
+  {
+   "id": "IRT-2026-0019",
+   "issueId": "ISS-2026-0117",
+   "department": "General Ward",
+   "date": "2026-10-26",
+   "time": "14:00",
+   "returnedBy": "Ward Staff · Demo",
+   "receivedBy": "R. Meena",
+   "status": "Accepted",
+   "decision": "Accept",
+   "verifiedBy": "R. Meena",
+   "verifiedAt": "2026-10-26T14:00",
+   "remarks": "Unused syringe packs returned from ward.",
+   "verificationNotes": "5 sealed packs inspected and accepted as usable.",
+   "lines": [
+    {
+     "itemId": "ST-001",
+     "batch": "SY-026",
+     "qty": 5,
+     "allocations": [
+      {
+       "condition": "Good",
+       "qty": 5,
+       "reason": "Unused supplies",
+       "remarks": "Sealed packs"
+      }
+     ]
+    }
+   ],
+   "activity": [
+    {
+     "at": "2026-10-26T13:40",
+     "activity": "Return submitted",
+     "staff": "R. Meena",
+     "details": "None; pending inspection"
+    },
+    {
+     "at": "2026-10-26T14:00",
+     "activity": "Return accepted",
+     "staff": "R. Meena",
+     "details": "5 packs added to usable stock"
+    }
+   ]
+  }
+ ],
+ "adjustments": [
+  {
+   "location": "Central Store",
+   "itemId": "ST-004",
+   "batch": "",
+   "reviewRemarks": "",
+   "rejectionReason": "",
+   "posted": false,
+   "id": "ADJ-2026-0031",
+   "date": "2026-10-28",
+   "systemStock": 80,
+   "physical": 78,
+   "reason": "Physical Count Discrepancy",
+   "remarks": "2 reams short during the physical count.",
+   "evidence": "Count sheet attached (illustrative)",
+   "requestedBy": "R. Meena",
+   "status": "Pending Approval",
+   "activity": [
+    {
+     "at": "2026-10-28T12:00",
+     "activity": "Created and counted",
+     "staff": "R. Meena",
+     "details": "None; system snapshot 80, physical count 78"
+    },
+    {
+     "at": "2026-10-28T12:15",
+     "activity": "Submitted for approval",
+     "staff": "R. Meena",
+     "details": "None; pending independent review"
+    }
+   ]
+  },
+  {
+   "location": "Central Store",
+   "itemId": "ST-004",
+   "batch": "",
+   "reviewRemarks": "",
+   "rejectionReason": "",
+   "posted": false,
+   "id": "ADJ-2026-0030",
+   "date": "2026-10-27",
+   "systemStock": 80,
+   "physical": 79,
+   "reason": "Data Correction",
+   "remarks": "Possible duplicate issue entry; verify before submission.",
+   "requestedBy": "Store Manager",
+   "status": "Draft",
+   "activity": [
+    {
+     "at": "2026-10-27T16:00",
+     "activity": "Created and counted",
+     "staff": "Store Manager",
+     "details": "None; system snapshot 80, physical count 79"
+    }
+   ]
+  },
+  {
+   "location": "Central Store",
+   "itemId": "ST-004",
+   "batch": "",
+   "reviewRemarks": "",
+   "rejectionReason": "No count sheet; recount required.",
+   "posted": false,
+   "id": "ADJ-2026-0029",
+   "date": "2026-10-26",
+   "systemStock": 80,
+   "physical": 77,
+   "reason": "Other",
+   "remarks": "Shortage noted without supporting count sheet.",
+   "requestedBy": "R. Meena",
+   "status": "Rejected",
+   "approvedBy": "Store Manager",
+   "approvedAt": "2026-10-26T17:00",
+   "activity": [
+    {
+     "at": "2026-10-26T15:00",
+     "activity": "Created and counted",
+     "staff": "R. Meena",
+     "details": "None; system snapshot 80, physical count 77"
+    },
+    {
+     "at": "2026-10-26T15:10",
+     "activity": "Submitted for approval",
+     "staff": "R. Meena",
+     "details": "None; pending independent review"
+    },
+    {
+     "at": "2026-10-26T17:00",
+     "activity": "Rejected",
+     "staff": "Store Manager",
+     "details": "No ledger change; recount required"
+    }
+   ]
+  },
+  {
+   "location": "Central Store",
+   "itemId": "ST-004",
+   "batch": "",
+   "reviewRemarks": "Count sheet verified.",
+   "rejectionReason": "",
+   "posted": true,
+   "id": "ADJ-2026-0026",
+   "date": "2026-10-22",
+   "systemStock": 82,
+   "physical": 80,
+   "reason": "Physical Count Discrepancy",
+   "remarks": "2 reams damaged by water leak and written off.",
+   "evidence": "Count sheet attached (illustrative)",
+   "requestedBy": "R. Meena",
+   "status": "Approved",
+   "approvedBy": "Store Manager",
+   "approvedAt": "2026-10-22T15:00",
+   "postedBy": "Store Manager",
+   "postedAt": "2026-10-22T15:30",
+   "activity": [
+    {
+     "at": "2026-10-22T11:00",
+     "activity": "Created and counted",
+     "staff": "R. Meena",
+     "details": "None; system snapshot 82, physical count 80"
+    },
+    {
+     "at": "2026-10-22T11:10",
+     "activity": "Submitted for approval",
+     "staff": "R. Meena",
+     "details": "None; pending independent review"
+    },
+    {
+     "at": "2026-10-22T15:00",
+     "activity": "Approved",
+     "staff": "Store Manager",
+     "details": "None; awaiting authorized posting"
+    },
+    {
+     "at": "2026-10-22T15:30",
+     "activity": "Posted",
+     "staff": "Store Manager",
+     "details": "Decrease 2 reams posted once"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.sites-runtime/
+*.tsbuildinfo
+
+.netlify/
+
+.env*
+!.env.example

@@ -1,0 +1,53 @@
+{
+  "name": "hms-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CDFC HMS REST API (Express + Prisma + MySQL)",
+  "type": "module",
+  "packageManager": "pnpm@10.11.0",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "node dist/server.js",
+    "build": "tsc -p tsconfig.json && node scripts/copy-settings.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "db:generate": "prisma generate",
+    "db:deploy": "prisma migrate deploy",
+    "db:seed": "prisma db seed",
+    "db:reset": "prisma migrate reset --force",
+    "db:migration": "prisma migrate dev --create-only",
+    "db:setup": "tsx scripts/create-database.ts && prisma migrate deploy && prisma db seed",
+    "db:create": "tsx scripts/create-database.ts",
+    "test:admin": "node tests/admin-operations.test.mjs",
+    "test:integration": "node scripts/run-isolated-integration.mjs",
+    "test:management": "node tests/management.test.mjs",
+    "test:central-store": "node scripts/test-central-store-reports.mjs",
+    "db:seed:central-store": "tsx prisma/seed-central-store.ts"
+  },
+  "prisma": {
+    "seed": "tsx prisma/seed.ts"
+  },
+  "dependencies": {
+    "@prisma/client": "6.19.3",
+    "cors": "2.8.5",
+    "dotenv": "16.6.1",
+    "express": "5.1.0",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "@types/cors": "2.8.19",
+    "@types/express": "5.0.3",
+    "@types/node": "22.20.5",
+    "mysql2": "3.24.6",
+    "prisma": "6.19.3",
+    "tsx": "4.20.6",
+    "typescript": "5.9.3"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "prisma",
+      "@prisma/client",
+      "@prisma/engines",
+      "esbuild"
+    ]
+  }
+}

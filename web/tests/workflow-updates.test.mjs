@@ -1,0 +1,23 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import ts from 'typescript';
+async function moduleAt(path){let source=fs.readFileSync(new URL(path,import.meta.url),'utf8').replace("import {recognizeInvoice} from './invoiceOcr';",'const recognizeInvoice=()=>{};');let js=ts.transpileModule(source,{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.ES2022}}).outputText;return import('data:text/javascript;base64,'+Buffer.from(js).toString('base64'))}
+const {calculateSettlement:s}=await moduleAt('../src/features/ip-registration/settlement.ts');
+const bill={id:'b',gross:100,discount:0,paid:0,status:'Pending',opIpNumber:'IP1',patientId:'P1',patientType:'IP'};
+assert.equal(s([],[],[],'IP1','P1').settled,false);
+assert.equal(s([bill],[],[],'IP1','P1').outstanding,100);
+assert.equal(s([{...bill,paid:100}],[],[],'IP1','P1').settled,true);
+assert.equal(s([{...bill,paid:100}],[],[{billId:'b',status:'Approved'}],'IP1','P1').settled,false);
+assert.equal(s([{...bill,paid:100}],[{approved:50,settled:0,patientId:'P1',status:'Approved'}],[],'IP1','P1').outstanding,50);
+assert.equal(s([bill],[{billId:'b',approved:50,settled:0,patientId:'P1',status:'Active'}],[],'IP1','P1').outstanding,100);
+assert.equal(s([{...bill,status:'Cancelled'}],[],[],'IP1','P1').settled,false);
+assert.equal(s([{...bill,paid:100.01}],[],[],'IP1','P1').outstanding,0);
+assert.equal(s([{...bill,patientId:'P2',opIpNumber:'IP2'}],[],[],'IP1','P1').billCount,0);
+const {parseInvoiceText:p}=await moduleAt('../src/features/pharmacy/invoiceExtraction.ts');
+const lines=[{medicineId:'m',quantity:5,pricePaise:100}],masters=[{id:'m',name:'Paracetamol',code:'PAR'}];
+const extracted=p('Invoice No: INV-001\nInvoice Date: 31/10/2026\nParacetamol qty: 8 rate: 2.50 batch: ABC-1 expiry: 2027-12-31',lines,masters);
+assert.equal(extracted.invoiceNumber,'INV-001');assert.equal(extracted.invoiceDate,'2026-10-31');assert.equal(extracted.lines[0].quantity,8);assert.equal(extracted.lines[0].pricePaise,250);assert.equal(extracted.lines[0].batch,'ABC-1');
+assert.equal(p('Date: 31/02/2026\nParacetamol 999 555',lines,masters).invoiceDate,'');
+assert.equal(p('Paracetamol 999 555',lines,masters).lines[0].quantity,5);
+assert.ok(p('Other item qty: 800',lines,masters).warnings.length);assert.equal(p('Other item qty: 800',lines,masters).lines[0].quantity,5);
+console.log('PASS workflow updates: settlement arithmetic, refund/credit gates, cancellation, patient isolation and conservative invoice extraction');

@@ -1,0 +1,17 @@
+[Unit]
+Description=HMS API
+After=network-online.target
+Wants=network-online.target
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/srv/hms/api
+Environment=NODE_ENV=production
+ExecStart=NODE_ABSOLUTE_PATH /srv/hms/api/dist/server.js
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+UMask=0077
+[Install]
+WantedBy=multi-user.target

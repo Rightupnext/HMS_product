@@ -1,0 +1,176 @@
+/* HMS blue theme — loaded last so it applies consistently to every workspace.
+   Palette: navy header, white sidebar, light-blue active states, blue primary actions. */
+:root{
+ --hms-navy:#0c4a6e;--hms-navy-2:#0a3d5c;--hms-primary:#1a6fb5;--hms-primary-hover:#0f5a96;
+ --hms-sky:#e6f2fb;--hms-sky-2:#d4e8f7;--hms-bg:#f2f7fb;--hms-line:#dbe7f0;--hms-ink:#1c2b3a;--hms-muted:#6b7f90;
+ --purple:var(--hms-primary);--purple-hover:var(--hms-primary-hover);--purple-light:var(--hms-sky);--purple-mid:var(--hms-sky-2);
+ --border:var(--hms-line);--background:var(--hms-bg)}
+body{background:var(--hms-bg)}
+
+/* Brand mark (replaces the old image logo) */
+.hms-brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--hms-navy);line-height:1}
+.hms-brand-mark{display:grid;place-items:center;width:38px;height:38px;flex:none;border-radius:11px;background:linear-gradient(135deg,#2f8fd8,#0c4a6e);color:#fff;font:700 24px/1 'Poppins',sans-serif;box-shadow:0 4px 12px #0c4a6e33}
+.hms-brand-text{display:flex;flex-direction:column;font:700 21px/1 'Poppins',sans-serif;letter-spacing:.4px;color:inherit}
+.hms-brand-text small{margin-top:4px;font:500 10.5px/1 'Poppins',sans-serif;letter-spacing:.3px;color:var(--hms-muted)}
+.hms-brand-light{color:#fff}.hms-brand-light .hms-brand-text small{color:#cfe6f7}
+.hms-brand-light .hms-brand-mark{background:#ffffff26;border:1px solid #ffffff55;box-shadow:none}
+:is(.brand,.ph-brand,.ot-brand,.bw-brand,.dc-sidebar-brand,.mg-side,.sa-side,.nurse-side)>.hms-brand{margin:6px 0 14px}
+:is(.mg-side,.sa-side,.nurse-side)>.hms-brand{margin:10px 16px 22px}
+
+
+/* Sidebars: white with light-blue active pill */
+:is(.sidebar,.ph-side,.ot-sidebar,.bw-sidebar,.dc-sidebar,.mg-side,.sa-side,.nurse-side){background:#fff!important;border-right:1px solid var(--hms-line)!important}
+:is(.sidebar,.ph-side,.ot-sidebar,.bw-sidebar,.dc-sidebar,.mg-side,.sa-side,.nurse-side) .ant-menu{background:transparent!important}
+:is(.sidebar,.ph-side,.ot-sidebar,.bw-sidebar,.dc-sidebar,.mg-side,.sa-side,.nurse-side) .ant-menu-item-selected,
+:is(.sidebar,.ph-side,.ot-sidebar,.bw-sidebar,.dc-sidebar,.mg-side,.sa-side,.nurse-side) :is(button,a).active,
+:is(.sidebar,.ph-side,.ot-sidebar,.bw-sidebar,.dc-sidebar,.mg-side,.sa-side,.nurse-side) [aria-current=page]{background:var(--hms-sky)!important;color:var(--hms-primary)!important;font-weight:600;border-radius:10px;text-decoration:none!important}
+:is(.sidebar,.ph-side,.ot-sidebar,.bw-sidebar,.dc-sidebar,.mg-side,.sa-side,.nurse-side) .ant-menu-item-selected *{color:var(--hms-primary)!important;text-decoration:none!important}
+:is(.sidebar,.ph-side,.ot-sidebar,.bw-sidebar,.dc-sidebar,.mg-side,.sa-side,.nurse-side) .ant-menu-submenu-selected>.ant-menu-submenu-title{color:var(--hms-primary)!important}
+
+/* Cards, tables, page */
+:is(.main-shell,.ph-main,.ot-main,.nurse-main,.mg-main,.sa-main,.bw-main,.dc-main)>main{background:var(--hms-bg)}
+.ant-card,.card{border-color:var(--hms-line)}
+.ant-table-thead>tr>th,table thead th{background:#eef5fb!important;color:#2a557a!important}
+.ant-btn-primary{background:var(--hms-primary);border-color:var(--hms-primary)}
+.ant-btn-primary:not(:disabled):hover{background:var(--hms-primary-hover)!important;border-color:var(--hms-primary-hover)!important}
+
+/* Login: split card — blue visual panel + form */
+.workspace-login.hms-login{display:grid;place-items:center;min-height:100vh;padding:24px;background:radial-gradient(ellipse at 10% 0%,#cfe5f6 0,transparent 55%),radial-gradient(ellipse at 100% 100%,#d9ecfa 0,transparent 50%),#eef5fb}
+.hms-login-frame{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);width:min(100%,1000px);min-height:600px;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 30px 80px #0c4a6e2e}
+.hms-login-visual{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:48px 40px;background:linear-gradient(150deg,#0a3d5c 0%,#0f5a8c 55%,#1a7cc4 100%);color:#fff}
+.hms-login-orb{position:absolute;border-radius:50%;background:#ffffff12}
+.hms-login-orb.one{width:300px;height:300px;top:-90px;left:-110px}
+.hms-login-orb.two{width:260px;height:260px;bottom:-110px;right:-80px;background:#ffffff0f}
+.hms-login-visual-body{position:relative;max-width:320px}
+.hms-login-visual .hms-brand{margin-bottom:34px}
+.hms-login-visual .hms-brand-mark{width:54px;height:54px;font-size:32px;border-radius:15px}
+.hms-login-visual .hms-brand-text{font-size:32px}.hms-login-visual .hms-brand-text small{font-size:12px}
+.hms-login-visual p{margin:0 0 26px;font-size:15px;line-height:1.6;color:#e3f1fc}
+.hms-login-visual ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.hms-login-visual li{display:flex;align-items:center;gap:12px;font-size:14px;color:#fff}
+.hms-login-visual li .anticon{font-size:18px;color:#8fd0ff}
+.hms-login-form{display:flex;flex-direction:column;justify-content:center;padding:48px 52px}
+.hms-login-form h1{margin:0;font-size:32px;font-weight:700;color:var(--hms-ink)!important;letter-spacing:-.4px}
+.hms-login-sub{margin:6px 0 26px;color:var(--hms-muted)}
+.hms-login-workspace{display:grid;gap:6px;margin-bottom:18px}
+.hms-login-workspace label,.hms-login-form .ant-form-item-label>label{font-weight:600;color:var(--hms-ink)}
+.hms-login-workspace small{color:var(--hms-muted);font-size:12px}
+.hms-login-form .ant-form-item{margin-bottom:18px}
+.hms-login-form .ant-input-affix-wrapper{border-radius:10px;background:#f7fafd}
+.hms-login-form .ant-input-prefix{color:#8aa3b8;margin-right:8px}
+.hms-login-submit{height:48px!important;border-radius:10px!important;font-weight:600;background:linear-gradient(90deg,#0f5a96,#1a7cc4)!important;border:0!important;margin-top:6px}
+.hms-login-submit:hover{filter:brightness(1.07)}
+.hms-login-form .ant-alert{margin-bottom:16px}
+.hms-login-form footer{margin-top:28px;text-align:center;font-size:12px;color:#93a6b6}
+@media(max-width:820px){.hms-login-frame{grid-template-columns:1fr}.hms-login-visual{padding:32px 28px}.hms-login-visual ul{display:none}.hms-login-visual p{margin:0}.hms-login-visual .hms-brand{margin-bottom:16px}.hms-login-form{padding:32px 26px}}
+
+/* Specificity boosters: older per-workspace sheets (loaded lazily) force transparent active items
+   and restyle every span in a brand block; these win regardless of load order. */
+html body .hms-brand{display:inline-flex!important;align-items:center;gap:10px;white-space:nowrap;padding:0!important}
+html body .hms-brand .hms-brand-mark{display:grid!important;place-items:center;width:38px;height:38px;font-size:24px!important;font-weight:700!important;letter-spacing:0!important;color:#fff!important}
+html body .hms-brand .hms-brand-text{display:flex!important;flex-direction:column;font-size:21px!important;font-weight:700!important;letter-spacing:.4px!important;color:var(--hms-navy)!important;white-space:nowrap}
+html body .hms-brand .hms-brand-text small{font-size:10.5px!important;font-weight:500!important;letter-spacing:.3px!important;color:var(--hms-muted)!important;white-space:nowrap}
+html body .hms-login-visual .hms-brand .hms-brand-mark{width:54px;height:54px;font-size:32px!important}
+html body .hms-login-visual .hms-brand .hms-brand-text{font-size:32px!important;color:#fff!important}
+html body .hms-login-visual .hms-brand .hms-brand-text small{font-size:12px!important;color:#cfe6f7!important}
+html body aside .ant-menu .ant-menu-item.ant-menu-item-selected,
+html body aside nav .ant-btn.ant-btn-primary{background:var(--hms-sky)!important;color:var(--hms-primary)!important;font-weight:600;border-radius:10px;box-shadow:inset 3px 0 0 var(--hms-primary)!important;border-color:transparent!important}
+html body aside .ant-menu .ant-menu-item.ant-menu-item-selected *,
+html body aside nav .ant-btn.ant-btn-primary *{color:var(--hms-primary)!important;text-decoration:none!important}
+html body .hms-brand,html body .hms-brand *{text-transform:none!important;text-align:left!important}
+
+/* ===== Navbar (white, reference layout): toggle · title + welcome · search · icons · profile ===== */
+html body :is(.topbar,.sa-top,.ph-top,.ot-top,.nurse-top,.mg-top,.dc-topbar,.bw-topbar){background:#fff!important;color:var(--hms-ink)!important;border-bottom:1px solid #e8eef4!important;box-shadow:0 1px 0 #0c4a6e08!important;min-height:72px;height:auto;padding-top:10px;padding-bottom:10px;gap:16px;position:sticky;top:0;z-index:100}
+.hms-greeting{display:flex;flex-direction:column;justify-content:center;min-width:0;margin-right:auto;line-height:1.25}
+.hms-greeting>strong{font-size:20px;font-weight:700;color:var(--hms-ink);letter-spacing:-.2px;white-space:nowrap}
+.hms-greeting>span{font-size:13px;color:var(--hms-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.topbar-left{display:flex;align-items:center;gap:14px;min-width:0;flex:1}
+/* toggle + icon buttons: soft square buttons */
+html body :is(.topbar,.sa-top,.ph-top,.ot-top,.nurse-top,.mg-top,.dc-topbar,.bw-topbar) :is(.ant-btn,button):not(.ant-btn-primary):not(.ant-input-search-button){background:transparent!important;border:0!important;box-shadow:none!important;color:#475569!important}
+html body :is(.topbar,.sa-top,.ph-top,.ot-top,.nurse-top,.mg-top,.dc-topbar,.bw-topbar) :is(.ant-btn,button):not(.ant-btn-primary):not(.ant-input-search-button):hover{background:#f1f5f9!important;color:var(--hms-primary)!important}
+html body :is(.notification-button,.bw-notification){position:relative;width:40px;height:40px;border-radius:12px!important}
+html body :is(.notification-button,.bw-notification) i{position:absolute;top:4px;right:4px;min-width:17px;height:17px;padding:0 4px;border-radius:9px;background:var(--hms-primary)!important;color:#fff!important;font:600 10px/17px 'Poppins',sans-serif;font-style:normal}
+/* search: rounded grey pill like the reference */
+html body :is(.topbar,.sa-top,.ph-top,.ot-top,.nurse-top,.mg-top,.dc-topbar,.bw-topbar) .ant-input-search{max-width:320px}
+html body :is(.topbar,.sa-top,.ph-top,.ot-top,.nurse-top,.mg-top,.dc-topbar,.bw-topbar) :is(.ant-input-search .ant-input,.ant-input-affix-wrapper){background:#f8fafc!important;border-color:#e2e8f0!important;border-radius:10px 0 0 10px!important;height:40px;color:var(--hms-ink)!important}
+html body :is(.topbar,.sa-top,.ph-top,.ot-top,.nurse-top,.mg-top,.dc-topbar,.bw-topbar) .ant-input-affix-wrapper{border-radius:10px!important}
+html body :is(.topbar,.sa-top,.ph-top,.ot-top,.nurse-top,.mg-top,.dc-topbar,.bw-topbar) .ant-input-search-button{height:40px!important;border-radius:0 10px 10px 0!important;background:#f8fafc!important;border-color:#e2e8f0!important;color:#475569!important;box-shadow:none!important}
+/* clock: subtle */
+html body :is(.topbar,.sa-top,.ph-top,.ot-top,.nurse-top,.mg-top,.dc-topbar,.bw-topbar) :is(.live-clock,[class*=clock],.ot-top-date){color:var(--hms-muted)!important}
+html body :is(.topbar,.sa-top,.ph-top,.ot-top,.nurse-top,.mg-top,.dc-topbar,.bw-topbar) :is(.live-clock,[class*=clock]) *{color:var(--hms-muted)!important}
+.top-divider{background:#e2e8f0!important}
+/* profile chip: avatar + name */
+html body :is(.topbar,.sa-top,.ph-top,.ot-top,.nurse-top,.mg-top,.dc-topbar,.bw-topbar) .ant-dropdown-trigger{display:inline-flex!important;align-items:center;gap:10px;height:46px!important;padding:3px 12px 3px 4px!important;border-radius:14px!important;color:var(--hms-ink)!important;font-weight:600}
+html body :is(.topbar,.sa-top,.ph-top,.ot-top,.nurse-top,.mg-top,.dc-topbar,.bw-topbar) .ant-dropdown-trigger *{color:var(--hms-ink)}
+html body :is(.topbar,.sa-top,.ph-top,.ot-top,.nurse-top,.mg-top,.dc-topbar,.bw-topbar) :is(.ant-avatar,[class*=avatar]){width:38px!important;height:38px!important;line-height:38px!important;border-radius:50%!important;background:linear-gradient(135deg,#2f8fd8,#0c4a6e)!important;color:#fff!important;font-weight:600;display:inline-grid!important;place-items:center}
+html body :is(.topbar,.sa-top,.ph-top,.ot-top,.nurse-top,.mg-top,.dc-topbar,.bw-topbar) :is(.ant-avatar,[class*=avatar]) *{color:#fff!important}
+
+/* ===== Sidebar (reference layout): brand · menu with chevrons · help card ===== */
+html body :is(.sidebar,.ph-side,.ot-sidebar,.bw-sidebar,.dc-sidebar,.mg-side,.sa-side,.nurse-side){display:flex!important;flex-direction:column;background:#fff!important;border-right:1px solid #e8eef4!important;box-shadow:none!important}
+html body :is(.sidebar,.ph-side,.ot-sidebar,.bw-sidebar,.dc-sidebar,.mg-side,.sa-side,.nurse-side) :is(.brand,.ph-brand,.ot-brand,.bw-brand,.dc-sidebar-brand){border-bottom:0!important;padding-bottom:8px!important}
+html body aside :is(.ant-menu-item,.ant-menu-submenu-title){border-radius:10px!important;margin-inline:10px!important;width:calc(100% - 20px)!important;color:#334155}
+html body aside :is(.ant-menu-item,.ant-menu-submenu-title):hover{background:#f1f7fc!important;color:var(--hms-primary)!important}
+html body aside .ant-menu .ant-menu-item.ant-menu-item-selected,
+html body aside nav .ant-btn.ant-btn-primary,
+html body aside :is(button,a).active{background:var(--hms-sky)!important;color:var(--hms-primary)!important;box-shadow:none!important;border-color:transparent!important;font-weight:600}
+html body aside .ant-menu-item-selected::after{display:none!important}
+html body aside .ant-menu-sub.ant-menu-inline{background:transparent!important}
+@media(max-width:900px){.hms-greeting>span{display:none}.hms-greeting>strong{font-size:16px}}
+
+/* ===== Navbar start: collapse toggle + greeting ===== */
+.hms-topbar-start{display:flex;align-items:center;gap:14px;min-width:0;margin-right:auto}
+.hms-topbar-start .hms-greeting{margin-right:0}
+html body .hms-collapse-toggle{display:grid!important;place-items:center;flex:none;width:40px;height:40px;border-radius:12px!important;border:1px solid #e2e8f0!important;background:#f8fafc!important;color:var(--hms-primary)!important;font-size:18px;cursor:pointer;transition:background .15s,color .15s}
+html body .hms-collapse-toggle:hover{background:var(--hms-sky)!important;color:var(--hms-primary-hover)!important}
+@media(max-width:900px){html body .hms-collapse-toggle{display:none!important}}
+
+/* ===== Collapsed sidebar (desktop): icons only ===== */
+@media(min-width:901px){
+ html body.hms-collapsed :is(.sidebar,.ph-side,.ot-sidebar,.bw-sidebar,.dc-sidebar,.mg-side,.sa-side,.nurse-side){width:80px!important;min-width:80px!important;max-width:80px!important;flex:0 0 80px!important;overflow-x:hidden!important;padding-inline:0!important}
+ html body.hms-collapsed :is(.main-shell,.bw-shell){margin-left:80px!important}
+ html body.hms-collapsed :is(.nurse-shell,.ph-shell,.ot-shell,.sa-shell,.mg-shell){grid-template-columns:80px minmax(0,1fr)!important}
+ /* hide every label; keep icons */
+ html body.hms-collapsed aside *{font-size:0!important;letter-spacing:0!important}
+ html body.hms-collapsed aside :is(.anticon,.ant-menu-item-icon){font-size:19px!important}
+ html body.hms-collapsed aside svg{flex:none}
+ html body.hms-collapsed aside :is(.hms-brand-text,.workspace-label,.sidebar-data-status,.ant-menu-item-group-title,.ant-menu-sub,.ant-menu-submenu-arrow,.ant-menu-title-content,.ph-eyebrow,.dc-sidebar-bottom>div,.bw-user>div,.sidebar-bottom .doctor-profile>div,.sidebar-bottom svg){display:none!important}
+ html body.hms-collapsed aside :is(.brand,.ph-brand,.ot-brand,.bw-brand,.dc-sidebar-brand){display:flex!important;justify-content:center;padding:18px 0 10px!important;margin:0!important}
+ html body.hms-collapsed aside>.hms-brand{display:flex!important;justify-content:center;margin:18px auto 10px!important}
+ html body.hms-collapsed aside .hms-brand{gap:0!important}
+ html body.hms-collapsed aside :is(.ant-menu-item,.ant-menu-submenu-title,nav button,nav .ant-btn,.nurse-side button){display:flex!important;justify-content:center!important;align-items:center;gap:0!important;width:52px!important;min-width:0!important;height:46px!important;margin:4px auto!important;padding:0!important;border-radius:12px!important}
+ html body.hms-collapsed aside :is(.ant-menu-item,.ant-menu-submenu-title) .ant-menu-item-icon{margin:0!important}
+ html body.hms-collapsed aside .ant-menu-inline{width:100%!important}
+ html body.hms-collapsed aside :is(.sidebar-bottom,.bw-user,.dc-sidebar-bottom){display:flex!important;justify-content:center;padding:12px 0!important}
+ html body.hms-collapsed aside :is(.avatar,.ant-avatar){font-size:12px!important}
+ html body.hms-collapsed aside .ant-menu-submenu-selected>.ant-menu-submenu-title{background:var(--hms-sky)!important}
+ :is(.sidebar,.ph-side,.ot-sidebar,.bw-sidebar,.dc-sidebar,.mg-side,.sa-side,.nurse-side){transition:width .2s ease,min-width .2s ease,flex-basis .2s ease}
+ :is(.main-shell,.bw-shell){transition:margin-left .2s ease}
+}
+
+/* ===== Colourful metric icons (reference dashboard) ===== */
+html body .hms-metric .hms-metric-icon{width:46px!important;height:46px!important;border-radius:50%!important;font-size:20px!important;color:#fff!important;border:0!important;display:grid!important;place-items:center;box-shadow:0 6px 14px -6px var(--icon-shadow,#0e9fb0)}
+html body .hms-metric .hms-metric-icon *{color:#fff!important;stroke:currentColor}
+html body .hms-metric .hms-metric-top{min-height:46px!important}
+html body :nth-child(6n+1 of .hms-metric) .hms-metric-icon{background:linear-gradient(135deg,#17b3c4,#0b8a9c)!important;--icon-shadow:#0b8a9c}
+html body :nth-child(6n+2 of .hms-metric) .hms-metric-icon{background:linear-gradient(135deg,#ffa970,#f57c3d)!important;--icon-shadow:#f57c3d}
+html body :nth-child(6n+3 of .hms-metric) .hms-metric-icon{background:linear-gradient(135deg,#ef5a5f,#cf3238)!important;--icon-shadow:#cf3238}
+html body :nth-child(6n+4 of .hms-metric) .hms-metric-icon{background:linear-gradient(135deg,#3fd3ff,#16a6e0)!important;--icon-shadow:#16a6e0}
+html body :nth-child(6n+5 of .hms-metric) .hms-metric-icon{background:linear-gradient(135deg,#4cc98a,#23a465)!important;--icon-shadow:#23a465}
+html body :nth-child(6n+6 of .hms-metric) .hms-metric-icon{background:linear-gradient(135deg,#7f8cff,#5563e8)!important;--icon-shadow:#5563e8}
+/* Keep Ant Design menu icons visible when the shared workspace sidebar is collapsed. */
+@media(min-width:901px){
+ html body.hms-collapsed aside .ant-menu-item .ant-menu-item-icon,
+ html body.hms-collapsed aside .ant-menu-submenu-title .ant-menu-item-icon,
+ html body.hms-collapsed aside .ant-menu-item .anticon,
+ html body.hms-collapsed aside .ant-menu-submenu-title .anticon{display:inline-flex!important;visibility:visible!important;opacity:1!important;flex:0 0 20px!important;width:20px!important;min-width:20px!important;height:20px!important;font-size:20px!important;line-height:20px!important;align-items:center!important;justify-content:center!important}
+ html body.hms-collapsed aside .ant-menu-item svg,
+ html body.hms-collapsed aside .ant-menu-submenu-title svg{display:block!important;width:1em!important;height:1em!important;visibility:visible!important;opacity:1!important}
+ html body.hms-collapsed aside .ant-menu-inline-collapsed>.ant-menu-item,
+ html body.hms-collapsed aside .ant-menu-inline-collapsed>.ant-menu-submenu>.ant-menu-submenu-title{padding:0!important}
+}
+/* Restore direct SVG icons (including Lucide icons) inside collapsed workspace menus. */
+@media(min-width:901px){
+ html body.hms-collapsed aside :is(.ant-menu-item,.ant-menu-submenu-title) :is(svg,.anticon,.ant-menu-item-icon){display:inline-flex!important;visibility:visible!important;opacity:1!important;color:#1a6fb5!important}
+ html body.hms-collapsed aside :is(.ant-menu-item,.ant-menu-submenu-title) svg{width:20px!important;height:20px!important;min-width:20px!important;flex:0 0 20px!important;overflow:visible!important}
+ html body.hms-collapsed aside :is(.ant-menu-item,.ant-menu-submenu-title) .ant-menu-item-icon{font-size:20px!important}
+}

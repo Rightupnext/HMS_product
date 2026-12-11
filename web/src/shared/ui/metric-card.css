@@ -1,0 +1,19 @@
+.hms-metric{--metric-color:#2066a1;--metric-tint:#e7f0f7;box-sizing:border-box;display:flex;flex-direction:column;align-items:stretch;text-align:left;width:100%;min-width:0;min-height:236px;margin:0;padding:26px;background:#fff;border:1px solid #dbe9f4;border-radius:20px;font:inherit;box-shadow:0 5px 22px #1a6fb505;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.hms-metric-amber{--metric-color:#c48e38;--metric-tint:#fff4e4}.hms-metric-blue{--metric-color:#6288bf;--metric-tint:#edf2fb}.hms-metric-green{--metric-color:#639780;--metric-tint:#edf7f1}
+.hms-metric .hms-metric-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}.hms-metric .hms-metric-icon{width:50px;height:50px;border-radius:14px;background:var(--metric-tint);color:var(--metric-color);display:grid;place-items:center;font-size:24px}.hms-metric .hms-metric-arrow{color:#aac3d8;font-size:17px}
+.hms-metric .hms-metric-value{display:block;font-size:38px;font-weight:700;line-height:1.2;letter-spacing:-1px;color:#283641;margin:0 0 14px;overflow-wrap:anywhere}.hms-metric .hms-metric-label{display:block;color:var(--metric-color);font-size:16px;font-weight:650;line-height:1.45;margin:0 0 10px}.hms-metric .hms-metric-description{display:block;color:#869eb2;font-size:13px;font-weight:400;line-height:1.5;margin-top:auto}
+button.hms-metric{cursor:pointer}button.hms-metric:focus-visible{outline:3px solid #7cadd5;outline-offset:3px}@media(hover:hover){.hms-metric:hover{transform:translateY(-3px);border-color:#aacbe6;box-shadow:0 12px 28px #1a6fb512}button.hms-metric:hover .hms-metric-arrow{color:#2066a1}}
+:is(.fo-stats,.nurse-stats,.ph-stats,.ot-stats,.bw-dashboard-metrics,.dc-stats,.dc-summary-row){gap:20px!important;align-items:stretch}
+:is(.fo-stats,.nurse-stats,.ph-stats,.ot-stats,.bw-dashboard-metrics,.dc-stats,.dc-summary-row){grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))!important} @media(max-width:1100px){:is(.fo-stats,.ot-stats,.bw-dashboard-metrics,.dc-stats,.dc-summary-row){grid-template-columns:repeat(2,minmax(0,1fr))!important}.hms-metric{padding:22px;min-height:224px}}
+@media(max-width:600px){:is(.fo-stats,.nurse-stats,.ph-stats,.ot-stats,.bw-dashboard-metrics,.dc-stats,.dc-summary-row){grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}.hms-metric{padding:18px;min-height:218px;border-radius:16px}.hms-metric .hms-metric-value{font-size:30px}.hms-metric .hms-metric-label{font-size:14px}.hms-metric .hms-metric-description{font-size:12px}}
+@media(max-width:360px){:is(.fo-stats,.nurse-stats,.ph-stats,.ot-stats,.bw-dashboard-metrics,.dc-stats,.dc-summary-row){grid-template-columns:minmax(0,1fr)!important}}
+@media(prefers-reduced-motion:reduce){.hms-metric{transition:none}.hms-metric:hover{transform:none}}
+.q-metrics .ant-col{display:flex}.q-metrics .hms-metric{height:100%}
+
+/* Compact summary cards across HMS. */
+.hms-metric{min-height:150px!important;padding:18px 20px!important;border-radius:12px!important;box-shadow:0 2px 10px #1a6fb504}
+.hms-metric .hms-metric-top{margin-bottom:10px}.hms-metric .hms-metric-icon{width:34px;height:34px;font-size:18px;border-radius:9px}
+.hms-metric .hms-metric-value{font-size:28px!important;margin-bottom:6px;letter-spacing:-.5px}.hms-metric .hms-metric-label{font-size:14px!important;margin-bottom:5px}.hms-metric .hms-metric-description{font-size:12px!important;line-height:1.4}
+:is(.fo-stats,.nurse-stats,.ph-stats,.ot-stats,.bw-dashboard-metrics,.dc-stats,.dc-summary-row){gap:14px!important}
+@media(hover:hover){.hms-metric:hover{transform:translateY(-1px);box-shadow:0 5px 16px #1a6fb50d}}
+@media(max-width:600px){.hms-metric{padding:15px!important;min-height:150px!important}}

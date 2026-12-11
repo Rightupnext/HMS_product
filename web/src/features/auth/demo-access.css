@@ -1,0 +1,13 @@
+.hms-demo-entry{min-height:100dvh;display:grid;place-items:center;padding:24px;background:#f4f8fb}
+.hms-demo-login.ant-card{width:100%;max-width:440px;border:1px solid #dbe8f3;border-radius:18px;box-shadow:0 12px 40px #1a6fb509}
+.hms-demo-login .ant-card-body{padding:32px}.hms-demo-login img,.hms-demo-picker header img{width:166px;height:54px;object-fit:contain;object-position:left center}
+.hms-demo-login h1,.hms-demo-picker h1{font-size:25px;color:#22313f;line-height:1.4;margin:20px 0 8px}.hms-demo-login p,.hms-demo-picker>p{color:#758490;font-size:13px;line-height:1.6;margin-bottom:24px}
+.hms-demo-login .ant-alert{margin-bottom:18px}.hms-demo-login .ant-form-item{margin-bottom:20px}.hms-demo-login .ant-btn{height:42px}
+.hms-demo-picker{min-height:100dvh;padding:32px clamp(20px,6vw,96px) 48px;background:#f4f8fb}.hms-demo-picker header{display:flex;align-items:center;justify-content:space-between;gap:20px;max-width:1200px;margin:auto}.hms-demo-picker>h1,.hms-demo-picker>p,.hms-demo-workspace-grid{max-width:1200px;margin-inline:auto}
+.hms-demo-workspace-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.hms-demo-workspace.ant-btn{display:flex;justify-content:space-between;align-items:center;gap:20px;white-space:normal;text-align:left;height:auto;min-height:112px;padding:22px;background:white;border:1px solid #dbe8f3;border-radius:12px;color:#22313f;box-shadow:0 4px 16px #1a6fb504;transition:background .18s,border-color .18s,box-shadow .18s}
+.hms-demo-workspace>span:first-child{flex:1;min-width:0}.hms-demo-workspace strong{display:block;font-size:15px;line-height:1.5}.hms-demo-workspace small{display:block;font-size:12px;font-weight:400;color:#758490;line-height:1.6;margin-top:7px}
+.hms-demo-workspace.ant-btn:hover{background:#f8fbfe;border-color:#7eafd7;color:#1a6fb5;box-shadow:0 8px 20px #1a6fb50c}
+.hms-demo-workspace.ant-btn:focus-visible{outline:2px solid #6a97bb;outline-offset:3px}
+@media(max-width:900px){.hms-demo-workspace-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.hms-demo-workspace-grid{grid-template-columns:minmax(0,1fr)}.hms-demo-login .ant-card-body{padding:24px}.hms-demo-picker{padding:20px}.hms-demo-workspace.ant-btn{min-height:96px;padding:18px}}
+@media(prefers-reduced-motion:reduce){.hms-demo-workspace.ant-btn{transition:none}}

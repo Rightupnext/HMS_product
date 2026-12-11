@@ -1,0 +1,9 @@
+import {api as remote,http as remoteHttp} from '../../shared/api/http';
+import {serverMode} from '../../shared/api/dataSource';
+import {directoryPatients} from '../patients/patientRecords';
+import {emptyPreview,previewRequest,type PreviewState} from './previewEngine';
+const key='prems.v2.billing-preview';
+function read():PreviewState{const raw=localStorage.getItem(key);if(!raw)return emptyPreview();try{const s=JSON.parse(raw);if(!['bills','refunds','credits','payments','settlements','audit'].every(k=>Array.isArray(s[k])))throw Error();return s}catch{throw Error('Saved preview billing data could not be read. Export/reset this browser’s preview data before continuing.')}}
+async function local<T>(path:string,method='GET',body?:unknown):Promise<T>{const state=read();const lookups={patients:directoryPatients.map(p=>({id:p.id,name:p.name,type:p.type==='Inpatient'?'IP':'OP',opIpNumber:p.admission?.id??'',doctor:'',grade:'',referredBy:'',insurance:''})),doctors:[],services:[]};const result=previewRequest(state,path,method,body,lookups);if(method!=='GET'){localStorage.setItem(key,JSON.stringify(state));localStorage.setItem('prems.v2.billing-clearance',JSON.stringify({bills:state.bills,credits:state.credits,refunds:state.refunds}));window.dispatchEvent(new Event('prems:billing-updated'))}return structuredClone(result) as T}
+export const api={get:<T>(path:string,query?:Record<string,string|number|undefined>)=>serverMode?remote.get<T>(path,query):local<T>(path),post:<T>(path:string,body?:unknown)=>serverMode?remote.post<T>(path,body):local<T>(path,'POST',body),patch:<T>(path:string,body:unknown)=>serverMode?remote.patch<T>(path,body):local<T>(path,'PATCH',body)};
+export const http=<T>(path:string,init:RequestInit={})=>serverMode?remoteHttp<T>(path,init):local<T>(path,init.method??'GET',typeof init.body==='string'?JSON.parse(init.body):{});

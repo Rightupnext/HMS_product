@@ -1,0 +1,58 @@
+.fo-dashboard{--fo-panel:#eef1f5;--fo-line:#e3e6eb;--fo-ink:#1d2129;--fo-text:#3d434d;--fo-muted:#7a818c;display:flex;flex-direction:column;gap:14px;padding-bottom:28px;color:var(--fo-text)}
+.fo-dashboard h2{font-size:14px;font-weight:600;letter-spacing:0;color:var(--fo-ink);margin:0 0 12px}
+.fo-dashboard .ant-btn.fo-link{height:auto;padding:0;border:0;background:none;box-shadow:none;font-size:10.5px;font-weight:400;color:var(--fo-muted);gap:3px;line-height:1.4}
+.fo-dashboard .ant-btn.fo-link:hover{color:var(--purple)}
+.fo-dashboard .ant-btn.fo-link.strong{font-size:11.5px;font-weight:600;color:var(--fo-ink)}
+.fo-dashboard .ant-btn.fo-link.strong:hover{color:var(--purple)}
+
+
+.fo-stats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.fo-stat{background:var(--fo-panel);border-radius:6px;padding:16px 14px 14px;display:flex;flex-direction:column;min-width:0}
+.fo-stat strong{font-size:26px;font-weight:600;line-height:1.1;color:var(--fo-ink);margin-bottom:12px}
+.fo-stat-label{font-size:12px;font-weight:600;color:var(--fo-ink);margin-bottom:8px}
+.fo-stat-sub{font-size:10.5px;color:var(--fo-muted);display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+
+.fo-panel{background:var(--fo-panel);border-radius:6px;padding:14px 12px}
+.fo-quick-grid{display:flex;flex-wrap:wrap;gap:6px}
+.fo-dashboard .ant-btn.fo-quick-button{height:auto;min-height:36px;min-width:150px;justify-content:flex-start;padding:8px 10px;background:#fff;border:1px solid var(--fo-line);border-radius:4px;box-shadow:none;font-size:11px;font-weight:500;color:var(--fo-ink)}
+.fo-dashboard .ant-btn.fo-quick-button:hover{border-color:#b0c3d2;color:var(--purple)}
+
+.fo-main{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(250px,1fr);gap:10px}
+.fo-table-wrap{background:#fff;border:1px solid var(--fo-line);border-radius:4px;max-height:280px;overflow:auto}
+.fo-table{width:100%;border-collapse:collapse;font-size:11px}
+.fo-table th{position:sticky;top:0;background:#e9ecf0;color:var(--fo-ink);font-weight:500;text-align:left;padding:12px;white-space:nowrap;z-index:1}
+.fo-table td{padding:10px 12px;border-top:1px solid var(--fo-line);color:var(--fo-muted);white-space:nowrap}
+.fo-table .fo-name{display:block;color:var(--fo-text)}
+.fo-table .fo-sub{display:block;font-size:10px;color:var(--fo-muted)}
+.fo-table .fo-actions{text-align:right}
+.fo-table .fo-empty{text-align:center;padding:32px 12px}
+.fo-dashboard .ant-btn.fo-more{height:auto;padding:2px 6px;border:0;background:none;box-shadow:none;color:var(--fo-ink);font-size:18px}
+.fo-dashboard .ant-btn.fo-more:hover{background:var(--fo-panel)}
+
+.fo-attention-list{display:flex;flex-direction:column;gap:6px}
+.fo-dashboard .ant-btn.fo-attention-item{height:auto;justify-content:flex-start;gap:16px;padding:9px 10px;background:#fff;border:0;border-radius:4px;box-shadow:none;text-align:left;white-space:normal}
+.fo-dashboard .ant-btn.fo-attention-item:hover{background:#fafdff;box-shadow:inset 0 0 0 1px #c6d4e0}
+.fo-attention-item strong{font-size:15px;font-weight:600;color:var(--fo-ink);min-width:22px}
+.fo-attention-item span{font-size:11px;font-weight:400;color:var(--fo-muted)}
+
+.fo-bottom{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fo-summary h2{margin-bottom:10px}
+.fo-summary p{font-size:11.5px;color:var(--fo-muted);margin-bottom:10px}
+
+@media (max-width:1200px){.fo-stats{grid-template-columns:repeat(3,minmax(0,1fr))}.fo-main{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){.fo-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.fo-bottom{grid-template-columns:minmax(0,1fr)}.fo-dashboard .ant-btn.fo-quick-button{flex:1 1 140px;min-width:0}}
+
+/* Dashboard polish shared by doctor and front-office views. */
+.fo-dashboard{min-width:0;gap:18px}
+.fo-dashboard .fo-stats,.fo-dashboard .fo-main,.fo-dashboard .fo-bottom{min-width:0}
+.fo-dashboard .fo-stat,.fo-dashboard .fo-panel{min-width:0;border:1px solid var(--fo-line);border-radius:12px}
+.fo-dashboard .fo-panel{padding:20px}
+.fo-dashboard .fo-stat{padding:18px}
+.fo-dashboard .fo-stat-sub,.fo-dashboard .fo-summary p,.fo-dashboard .fo-attention-item span{font-size:12px;line-height:1.5}
+.fo-dashboard .fo-table{font-size:12px}
+.fo-dashboard .fo-table .fo-sub{font-size:11px}
+.fo-dashboard .fo-table-wrap{max-width:100%;overflow:auto}
+.fo-dashboard .fo-quick-grid{gap:10px}
+.fo-dashboard .ant-btn.fo-quick-button{min-height:40px;font-size:13px;gap:9px}
+.fo-dashboard .ant-btn.fo-link,.fo-dashboard .ant-btn.fo-link.strong{font-size:13px}
+.fo-dashboard .fo-main,.fo-dashboard .fo-bottom{gap:16px}

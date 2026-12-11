@@ -1,0 +1,21 @@
+<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1"><style>html,body,iframe{width:100%;height:100%;margin:0;border:0;display:block;overflow:hidden}</style><iframe title="Laboratory screen preview"></iframe><script type="module">
+import { initialDiagnostics, transitionReport, REVIEW_CHECKS, STORAGE_KEY } from '/src/features/laboratory/diagnosticsData.ts';
+const params=new URLSearchParams(location.search),screen=params.get('screen')||'reports',width=Number(params.get('width')||1440),f=document.querySelector('iframe');f.style.width=width+'px';
+const store=initialDiagnostics();let report=store.reports.find(r=>r.id==='RPT-1001');
+if(['review','approval','released','reports'].includes(screen))report=transitionReport(report,'submit','Lab Technician');
+if(['approval','released'].includes(screen))report=transitionReport(report,'verify','Sample Verifier','Source results and units reviewed.',REVIEW_CHECKS);
+if(screen==='released')report=transitionReport(report,'approve','Sample Approver','Approved for preview release.');
+store.reports=store.reports.map(r=>r.id==='RPT-1001'?report:r);localStorage.setItem(STORAGE_KEY,JSON.stringify(store));sessionStorage.setItem('prems.demo-role','laboratory');
+let route=screen==='backdate'?'backdate-alerts':screen==='details'?'reports/RPT-1012':['review','approval','released','draft'].includes(screen)?'ai-assistant/RPT-1001/workflow':['assistant','conversation'].includes(screen)?'ai-assistant':screen==='result'?'result-entry':screen;
+f.src='/login/laboratory#lab/'+route;
+const wait=async(fn)=>{for(let i=0;i<150;i++){const value=fn();if(value)return value;await new Promise(r=>setTimeout(r,60));}throw Error('Preview timed out')};
+f.onload=async()=>{try{await wait(()=>f.contentDocument.querySelector('.dc-shell'));const d=f.contentDocument,style=d.createElement('style');style.textContent='*,*:before,*:after{animation:none!important;transition:none!important;caret-color:transparent!important}.ant-modal-mask{opacity:1!important}.ant-zoom-appear,.ant-zoom-appear-start,.ant-zoom-enter,.ant-zoom-enter-start{opacity:1!important;transform:none!important}';d.head.append(style);
+if(screen==='result'){await wait(()=>d.querySelector('.dc-table-wrap'));const row=[...d.querySelectorAll('tbody tr')].find(e=>e.textContent.includes('Selvaraj S'));row.querySelector('button').click();await wait(()=>d.querySelector('.dc-result-modal'));for(const [label,value] of [['Result 1','14.2'],['Unit 1','g/dL'],['Reference range 1','13.0 – 17.0']]){const el=d.querySelector('[aria-label="'+label+'"]');Object.getOwnPropertyDescriptor(f.contentWindow.HTMLInputElement.prototype,'value').set.call(el,value);el.dispatchEvent(new f.contentWindow.Event('input',{bubbles:true}));}}
+if(screen==='conversation'){await wait(()=>d.querySelector('.dc-assistant-actions'));[...d.querySelectorAll('.dc-assistant-actions button')].find(e=>e.textContent.startsWith('Compare Previous Results')).click();await wait(()=>d.querySelector('.dc-assistant-response'));[...d.querySelectorAll('.dc-assistant-actions button')].find(e=>e.textContent.startsWith('Generate Report Draft')).click();}
+await new Promise(r=>setTimeout(r,250));f.contentWindow.scrollTo(0,0);await d.fonts.ready;
+const metrics={screen,width:f.contentWindow.innerWidth,scrollWidth:d.documentElement.scrollWidth,title:d.querySelector('h1')?.textContent};
+if(screen==='dashboard'){metrics.cards=[...d.querySelectorAll('.dc-stat')].map(card=>{const label=card.querySelector('.dc-stat-label').getBoundingClientRect(),value=card.querySelector('.dc-stat-value').getBoundingClientRect(),caption=card.querySelector('.dc-stat-sub').getBoundingClientRect();return{label:card.querySelector('.dc-stat-label').textContent,stacked:value.top>=label.bottom&&caption.top>=value.bottom}});metrics.sidebar=f.contentWindow.getComputedStyle(d.querySelector('.dc-shell')).display==='flex'?d.querySelector('.dc-sidebar').getBoundingClientRect().x>=0:true;}
+if(d.querySelector('.dc-result-modal')){const box=d.querySelector('.dc-result-modal').getBoundingClientRect();metrics.modal={x:box.x,width:box.width};}
+document.body.dataset.preview=JSON.stringify(metrics);
+}catch(e){document.body.dataset.preview=JSON.stringify({failed:e.message})}}
+</script>

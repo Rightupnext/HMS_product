@@ -1,0 +1,28 @@
+/* Shared compact metrics. Reserve two label lines so monetary and count values align. */
+.hms-metric{min-height:168px!important;padding:18px!important;border-radius:12px!important;background:#fff;border-color:#dae7f2;box-shadow:0 2px 8px #163e5f04;gap:0}
+.hms-metric .hms-metric-top{margin:0 0 10px;min-height:30px}
+.hms-metric .hms-metric-icon{width:30px;height:30px;border-radius:8px;font-size:16px}
+.hms-metric .hms-metric-label{min-height:2.8em;line-height:1.4;margin-bottom:4px;font-size:13px!important;overflow-wrap:anywhere}
+.hms-metric .hms-metric-value{font-size:26px!important;line-height:1.25;margin-bottom:6px;letter-spacing:-.4px;font-variant-numeric:tabular-nums}
+.hms-metric .hms-metric-description{font-size:11px!important;line-height:1.5;color:#778a9a}
+/* Administration summaries use a quiet, two-row design rather than tall dashboard tiles. */
+.sa-stats .hms-metric{display:grid;grid-template-columns:minmax(0,1fr) 30px;grid-template-rows:minmax(57px,auto) auto;column-gap:12px;row-gap:8px;min-height:132px!important;padding:18px!important;background:#fff;border-radius:12px!important;align-content:start}
+.sa-stats .hms-metric .hms-metric-label{grid-column:1;grid-row:1;order:0;min-height:57px;margin:0;color:#677987;font-size:12px!important;line-height:19px;font-weight:400}
+.sa-stats .hms-metric .hms-metric-value{grid-column:1/-1;grid-row:2;margin:0;font-size:25px!important;line-height:30px;color:#22313f}
+.sa-stats .hms-metric .hms-metric-top{display:flex;grid-column:2;grid-row:1;align-self:start;margin:0;min-height:30px}
+.sa-stats .hms-metric .hms-metric-description{display:none}
+.sa-overview-stats{grid-template-columns:repeat(12,minmax(0,1fr));gap:14px;align-items:stretch}
+.sa-overview-stats>.hms-metric{grid-column:span 3}
+.sa-overview-stats>.hms-metric:nth-child(n+5){grid-column:span 4}
+.sa-activity-empty{padding:8px 0 20px}.sa-activity-empty .ant-empty{margin:12px 0}
+:is(.fo-stats,.nurse-stats,.ph-stats,.ot-stats,.bw-dashboard-metrics,.dc-stats,.dc-summary-row){gap:14px!important}
+:where(.sa-main,.mg-main,.ph-main,.nurse-main,.ot-main,.dc-main,.bw-shell) .ant-card-head-wrapper{gap:10px;flex-wrap:wrap}
+:where(.sa-main,.mg-main,.ph-main,.nurse-main,.ot-main,.dc-main,.bw-shell) .ant-card-head-title{min-width:0;white-space:normal;overflow-wrap:anywhere}
+:where(.sa-main,.mg-main,.ph-main,.nurse-main,.ot-main,.dc-main,.bw-shell) .ant-card-extra{max-width:100%;margin-inline-start:auto;white-space:normal;font-size:12px}
+:where(.sa-main,.mg-main,.ph-main,.nurse-main,.ot-main,.dc-main,.bw-shell) .ant-table-cell .ant-space{flex-wrap:wrap;row-gap:6px!important}
+@media(hover:hover){.hms-metric:hover{transform:translateY(-1px);border-color:#a1c3de;box-shadow:0 5px 14px #1a6fb50b}.sa-stats .hms-metric:hover{box-shadow:0 5px 14px #1a6fb50b}}
+@media(max-width:1100px){.sa-overview-stats{grid-template-columns:repeat(6,minmax(0,1fr))}.sa-overview-stats>.hms-metric{grid-column:span 2}.sa-overview-stats>.hms-metric:nth-child(n+5){grid-column:span 2}.sa-overview-stats>.hms-metric:nth-child(n+4){grid-column:span 3}}
+@media(max-width:600px){.sa-overview-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.sa-overview-stats>.hms-metric:nth-child(n){grid-column:auto}.sa-overview-stats>.hms-metric:last-child{grid-column:1/-1}.hms-metric{padding:15px!important;min-height:160px!important}.sa-stats .hms-metric{padding:15px!important}.sa-stats .hms-metric .hms-metric-value{font-size:23px!important}.sa-stats .hms-metric{column-gap:8px}.hms-metric .hms-metric-value{font-size:24px!important}}
+@media(max-width:360px){.sa-overview-stats{grid-template-columns:minmax(0,1fr)}.sa-overview-stats>.hms-metric:nth-child(n){grid-column:auto}}
+@media(max-width:600px){.sa-stats .hms-metric .hms-metric-label{grid-column:1/-1}.sa-stats .hms-metric .hms-metric-top{display:none}}
+@media(prefers-reduced-motion:reduce){.hms-metric:hover{transform:none}}

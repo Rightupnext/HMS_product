@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+const auth='web/src/features/auth/WorkspaceLogin.tsx';
+let source=fs.readFileSync(auth,'utf8');
+source=source.replace("role==='laboratory'?'Laboratory login':","role==='ot'?'OT design preview':role==='laboratory'?'Laboratory login':");
+source=source.replace("role==='laboratory'?'Diagnostic requests, results and reports.':","role==='ot'?'Operation theatre dashboard and surgical schedule preview.':role==='laboratory'?'Diagnostic requests, results and reports.':");
+source=source.replace("<Button type={role==='laboratory'?'primary':'default'} onClick={()=>choose('laboratory')}>Laboratory</Button></div>","<Button type={role==='laboratory'?'primary':'default'} onClick={()=>choose('laboratory')}>Laboratory</Button>{!serverMode&&<Button type={role==='ot'?'primary':'default'} onClick={()=>choose('ot')}>OT preview</Button>}</div>");
+fs.writeFileSync(auth,source);
+const main='web/src/main.tsx';
+source=fs.readFileSync(main,'utf8');
+source=source.replace("access.role==='pharmacy'?<PharmacyWorkspace user={access} onLogout={onLogout}/>:","access.role==='pharmacy'?<PharmacyWorkspace user={access} onLogout={onLogout}/>:access.role==='ot'?<OTWorkspace onLogout={onLogout}/>:" );
+fs.writeFileSync(main,source);

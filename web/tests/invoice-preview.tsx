@@ -1,0 +1,8 @@
+import React from 'react';
+import {createRoot} from 'react-dom/client';
+import {InvoiceSheet,type InvoiceDocument} from '../src/shared/ui/InvoicePrint';
+const base:InvoiceDocument={kind:'pharmacy',number:'PH-TEST-001',date:'31 Oct 2026, 10:30 AM',patient:'Sample patient — fictional',patientId:'DEMO-001',encounter:'DEMO-ENC-001',doctor:'Dr. Sample',staff:'Pharmacy User',status:'Paid',lines:[{name:'Paracetamol 500 mg tablets',code:'MED-004',batch:'PAR-DEMO-A',expiry:'31 Dec 2027',quantity:10,rate:2},{name:'Long medicine name used to verify wrapping inside the invoice table without hiding the amount',code:'MED-002',batch:'DEMO-002',expiry:'31 Jul 2028',quantity:30,rate:3.5,discount:5}],subtotal:125,discount:5,total:120,paid:120,method:'UPI',reference:'UPI-TEST-001',amountWords:'Indian Rupees One Hundred Twenty Only',note:'Fictional verification record.'};
+const cases=([['pharmacy',1],['pharmacy',2],['pharmacy',3],['laboratory',1],['laboratory',2],['consultation',1],['consultation',2]] as const);
+const params=new URLSearchParams(location.search);const choice=Number(params.get('case')||0);
+createRoot(document.getElementById('root')!).render(<InvoiceSheet data={{...base,kind:cases[choice][0]}} design={cases[choice][1]}/>);
+setTimeout(()=>{const sheet=document.querySelector('.hms-invoice')!;const nodes=Array.from(sheet.querySelectorAll('th,td,header,footer,.invoice-summary'));const problems=nodes.filter(n=>n.scrollWidth>n.clientWidth+2);document.body.dataset.layoutResult=problems.length?'FAIL':'PASS';document.body.dataset.overflowCount=String(problems.length);document.body.dataset.sheetWidth=String(sheet.getBoundingClientRect().width);},1500);

@@ -1,0 +1,7 @@
+import React,{useEffect,useState} from 'react';
+import {Alert,Button,Card,Table} from 'antd';
+import {serverMode} from '../../shared/api/dataSource';
+import {api} from '../../shared/api/http';
+import {when} from './careService';
+import type {Entry} from './workflowService';
+export default function FrontTransferInbox({onReview,version}:{onReview:(admission:string,bed:string)=>void;version:unknown}){const[rows,setRows]=useState<Entry[]>([]),[error,setError]=useState('');async function load(){try{setRows(await api.get('/front-office/nursing/transfers'));setError('')}catch(e){setError((e as Error).message)}}useEffect(()=>{if(serverMode)void load()},[version]);if(!serverMode)return null;return <Card title="Nursing bed transfer requests" extra={<Button onClick={load}>Refresh requests</Button>}>{error&&<Alert type="error" title={error}/>}<Table rowKey="id" dataSource={rows} size="small" pagination={{showTotal:(total:number,range:[number,number])=>`Showing ${range[0]}–${range[1]} of ${total} records`,pageSize:5}} scroll={{x:750}} columns={[{title:'Patient / Admission',render:(_,r)=>r.patientNo+' / '+r.encounterNo},{title:'Requested bed',render:(_,r)=>r.data.targetBed},{title:'Reason',render:(_,r)=>r.data.reason},{title:'Nurse',dataIndex:'recordedName'},{title:'Requested',render:(_,r)=>when(r.createdAt)},{title:'Action',render:(_,r)=><Button onClick={()=>onReview(r.encounterNo,r.data.targetBed)}>Review transfer</Button>}]}/></Card>}

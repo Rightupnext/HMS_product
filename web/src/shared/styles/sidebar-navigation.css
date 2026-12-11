@@ -1,0 +1,164 @@
+/* Shared sidebar geometry. Ant Design's inline selectors otherwise keep a
+   fixed item height even when a workstation label wraps to a second line. */
+:is(.mg-side,.sa-side,.screen-menu,.ot-sidebar,.bw-nav-menu) .ant-menu,
+.bw-nav-menu.ant-menu {
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+}
+:is(.mg-side,.sa-side,.screen-menu,.ot-sidebar,.bw-nav-menu) .ant-menu-inline,
+.bw-nav-menu.ant-menu-inline {
+  height: auto;
+}
+:is(.mg-side,.sa-side,.screen-menu,.ot-sidebar,.bw-nav-menu) :is(.ant-menu-item,.ant-menu-submenu-title) {
+  display: flex !important;
+  align-items: center !important;
+  column-gap: 10px !important;
+  box-sizing: border-box !important;
+  flex: none !important;
+  width: calc(100% - 8px) !important;
+  height: auto !important;
+  min-height: 42px !important;
+  margin: 3px 4px !important;
+  padding-block: 10px !important;
+  padding-inline: 12px 30px !important;
+  font-size: 13px !important;
+  line-height: 20px !important;
+  white-space: normal !important;
+  overflow: visible !important;
+  border: 0 !important;
+  border-radius: 7px !important;
+  box-shadow: none !important;
+  transition: color .16s ease, background-color .16s ease;
+}
+:is(.mg-side,.sa-side,.screen-menu,.ot-sidebar,.bw-nav-menu) .ant-menu-submenu {
+  height: auto !important;
+  min-height: 0 !important;
+  flex: none !important;
+  overflow: visible;
+}
+:is(.mg-side,.sa-side,.screen-menu,.ot-sidebar,.bw-nav-menu) .ant-menu-title-content {
+  display: block !important;
+  flex: 1 1 0% !important;
+  min-width: 0 !important;
+  margin-inline: 0 !important;
+  font-size: inherit !important;
+  line-height: 20px !important;
+  white-space: normal !important;
+  overflow: visible !important;
+  text-overflow: clip !important;
+  overflow-wrap: break-word;
+}
+:is(.mg-side,.sa-side,.screen-menu,.ot-sidebar,.bw-nav-menu) :is(.ant-menu-item-icon,.anticon) {
+  flex: 0 0 16px !important;
+  width: 16px;
+  min-width: 16px !important;
+  margin: 0 !important;
+  font-size: 16px !important;
+  line-height: 20px !important;
+  align-self: center !important;
+}
+:is(.mg-side,.sa-side,.screen-menu,.ot-sidebar,.bw-nav-menu) .ant-menu-submenu-arrow {
+  inset-inline-end: 12px !important;
+  top: 50% !important;
+}
+:is(.mg-side,.sa-side,.screen-menu,.ot-sidebar,.bw-nav-menu) .ant-menu-sub .ant-menu-item {
+  min-height: 36px !important;
+  padding-block: 8px !important;
+  padding-inline: 38px 12px !important;
+  font-size: 12px !important;
+}
+:is(.mg-side,.sa-side,.screen-menu,.ot-sidebar,.bw-nav-menu) .ant-menu-sub {
+  background: transparent !important;
+}
+:is(.mg-side,.sa-side,.screen-menu,.ot-sidebar,.bw-nav-menu) :is(.ant-menu-item-selected,.ant-menu-submenu-selected > .ant-menu-submenu-title) {
+  color: #1a6fb5 !important;
+  font-weight: 600;
+  background: transparent !important;
+}
+:is(.mg-side,.sa-side,.screen-menu,.ot-sidebar,.bw-nav-menu) :is(.ant-menu-item,.ant-menu-submenu-title)::after {
+  border: 0 !important;
+}
+:is(.mg-side,.sa-side,.screen-menu,.ot-sidebar,.bw-nav-menu) :is(.ant-menu-item,.ant-menu-submenu-title):hover {
+  color: #1a6fb5 !important;
+  background: transparent !important;
+  text-decoration: none !important;
+}
+:is(.mg-side,.sa-side,.screen-menu,.ot-sidebar,.bw-nav-menu) :is(.ant-menu-item,.ant-menu-submenu-title):hover .ant-menu-title-content {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  text-decoration-thickness: 1px;
+}
+:is(.mg-side,.sa-side,.screen-menu,.ot-sidebar,.bw-nav-menu) :is(.ant-menu-item,.ant-menu-submenu-title):focus-visible {
+  outline: 2px solid #7cadd5 !important;
+  outline-offset: -2px !important;
+}
+/* Button-based nurse and pharmacy navigation needs the same non-shrinking rows. */
+.nurse-side > .nurse-nav-group,
+.mg-side > .ant-menu,
+.sa-side > .ant-menu {
+  flex-shrink: 0;
+}
+:is(.nurse-nav-group,.nurse-submenu,.ph-side nav,.ph-mobile-nav nav) > .ant-btn {
+  height: auto !important;
+  min-height: 40px;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: flex-start;
+  white-space: normal !important;
+  line-height: 20px !important;
+  padding-block: 10px;
+  text-align: left;
+}
+:is(.nurse-nav-group,.nurse-submenu,.ph-side nav,.ph-mobile-nav nav) > .ant-btn > :not(.ant-btn-icon) {
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+:is(.mg-side,.sa-side,.ot-sidebar,.sidebar,.nurse-side,.ph-side) {
+  overscroll-behavior-y: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #c2d4e3 transparent;
+}
+.mg-side,.sa-side {
+  height: 100dvh;
+  overflow-x: hidden;
+  overflow-y: auto;
+  padding-bottom: 24px;
+}
+.dc-navigation .dc-nav-item {
+  flex: none;
+  height: auto;
+  min-height: 42px;
+  line-height: 20px !important;
+  white-space: normal;
+  padding-block: 10px;
+  align-items: center;
+}
+.dc-navigation .dc-nav-item > span {
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+.dc-navigation .dc-nav-item > .anticon {
+  flex: 0 0 16px;
+}
+/* Keep the sole account menu reachable at narrow widths as well. */
+@media (max-width: 760px) {
+  .billing-workstation .bw-topbar {
+    display: flex;
+    height: auto;
+    min-height: 60px;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 12px 16px;
+  }
+  .billing-workstation .bw-top-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-left: auto;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(.mg-side,.sa-side,.screen-menu,.ot-sidebar,.bw-nav-menu) * { transition: none !important; }
+}

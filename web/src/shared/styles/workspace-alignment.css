@@ -1,0 +1,119 @@
+/* Shared alignment for labelled filters and their action buttons. */
+.hms-filter-toolbar {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.hms-filter-toolbar > label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 0 1 240px;
+  min-width: 180px;
+  margin: 0;
+  font-size: 13px;
+  line-height: 20px;
+  color: #758490;
+}
+.hms-filter-toolbar > label > .ant-input {
+  width: 100%;
+  height: 40px;
+  min-height: 40px;
+  margin: 0;
+}
+.hms-filter-toolbar .hms-toolbar-actions {
+  align-self: flex-end;
+  gap: 12px !important;
+}
+.hms-filter-toolbar .hms-toolbar-actions .ant-btn {
+  height: 40px;
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 16px;
+  margin: 0;
+  line-height: 20px !important;
+}
+:is(.sa-filters,.ph-toolbar,.lab-toolbar,.ot-filters,.mg-period) {
+  align-items: flex-end;
+}
+:is(.sa-operation-filters,.mg-filters) {
+  align-items: end;
+}
+/* Desktop sidebars are already visible; the toggle opens the mobile drawer. */
+.mg-top > .hms-nav-toggle,
+.sa-top > .hms-nav-toggle {
+  display: none;
+  flex: 0 0 36px;
+  width: 36px;
+  height: 36px;
+  min-height: 36px;
+  padding: 0;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  box-shadow: none;
+  line-height: 1 !important;
+}
+.hms-nav-toggle.ant-btn .ant-btn-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+.hms-nav-toggle.ant-btn:hover {
+  background: #ecf2f6;
+  color: #1a6fb5;
+}
+.hms-nav-toggle.ant-btn:focus:not(:focus-visible) {
+  outline: none;
+  box-shadow: none;
+}
+.hms-nav-toggle.ant-btn:focus-visible {
+  outline: 2px solid #7cadd5;
+  outline-offset: 2px;
+}
+.mg-top > strong {
+  flex-shrink: 0;
+  font-size: 14px;
+  line-height: 24px;
+  margin: 0;
+}
+.mg-top,.sa-top {
+  align-items: center;
+}
+/* Filters must size to their controls, not stretch to the tallest adjacent label. */
+:is(.nurse-filters,.ph-toolbar,.sa-filters,.ot-filters){align-items:flex-end;row-gap:12px}
+.nurse-filters>*{flex:1 1 180px;min-width:0;max-width:100%}
+.nurse-filters>.ant-btn{flex:0 0 auto;align-self:flex-end}
+:is(.nurse-filters,.ph-toolbar,.sa-filters,.ot-filters)>label{display:flex;flex-direction:column;gap:6px;min-width:0;font-size:13px;line-height:20px}
+:is(.nurse-filters,.ph-toolbar,.sa-filters,.ot-filters)>:is(.ant-input,.ant-input-affix-wrapper,.ant-picker){height:40px;min-height:40px}
+:is(.nurse-filters,.ph-toolbar,.sa-filters,.ot-filters)>.ant-select{height:40px;min-height:40px}
+:is(.nurse-title,.ph-heading,.ot-heading,.dc-page-head,.bw-page-head,.mg-heading){min-width:0;flex-wrap:wrap;row-gap:12px}
+:is(.nurse-title,.ph-heading,.ot-heading,.dc-page-head,.bw-page-head,.mg-heading)>.ant-space{max-width:100%;flex-wrap:wrap}
+:is(.sa-main,.mg-main,.nurse-main,.ph-main,.ot-main,.dc-content,.bw-shell) :is(.ant-form-item-label,.ant-form-item-control){min-width:0}
+:is(.sa-main,.mg-main,.nurse-main,.ph-main,.ot-main,.dc-content,.bw-shell) .ant-form-item-label>label{height:auto;line-height:20px;white-space:normal}
+:is(.sa-top,.mg-top,.nurse-top,.ph-top,.ot-top,.dc-topbar,.bw-topbar){min-width:0;column-gap:12px;row-gap:10px}
+:is(.sa-top,.mg-top,.nurse-top,.ph-top,.ot-top,.dc-topbar,.bw-topbar)>.ant-btn{flex-shrink:0}
+@media(max-width:600px){
+  :is(.nurse-filters,.ph-toolbar,.sa-filters,.ot-filters)>:is(.ant-select,.ant-input,.ant-input-affix-wrapper,.ant-picker){min-width:0;max-width:100%;flex-basis:100%}
+  :is(.nurse-title,.ph-heading,.ot-heading,.dc-page-head,.bw-page-head,.mg-heading) :is(h1,p){overflow-wrap:anywhere}
+  .sa-top>.live-clock,.mg-top>.live-clock{margin-left:0;max-width:100%}
+}
+@media(max-width:900px) {
+  .sa-top > .hms-nav-toggle { display: inline-flex; }
+}
+@media(max-width:800px) {
+  .mg-top > .hms-nav-toggle { display: inline-flex; }
+}
+@media(max-width:540px) {
+  .hms-filter-toolbar > label { flex-basis: 100%; min-width: 0; }
+  .hms-filter-toolbar .hms-toolbar-actions { width: 100%; }
+  .hms-filter-toolbar .hms-toolbar-actions .ant-space-item { flex: 1 1 140px; }
+  .hms-filter-toolbar .hms-toolbar-actions .ant-btn { width: 100%; height: auto; min-height: 40px; }
+}

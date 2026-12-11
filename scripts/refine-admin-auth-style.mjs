@@ -1,0 +1,4 @@
+import fs from 'node:fs';
+const visual='<aside className="sa-login-visual"><strong>DR. PREM’S · CDFC HMS</strong><div className="sa-hospital-placeholder"><span>Hospital administration<br/><small>Healthcare · People · Technology</small></span></div><div><h2>Designed for better care.</h2><p>One connected workspace for hospital operations.</p></div></aside>';
+let p='web/src/features/auth/WorkspaceLogin.tsx',s=fs.readFileSync(p,'utf8');s=s.replace('return <div className="workspace-login"><Card><img','return <div className={\'workspace-login\'+(role===\'super-admin\'?\' sa-login\':\'\')}>{role===\'super-admin\'&&'+visual+'}<Card><img');fs.writeFileSync(p,s);
+p='web/src/features/super-admin/AdminAuth.tsx';s=fs.readFileSync(p,'utf8').replace('<div className="workspace-login"><Card>','<div className="workspace-login sa-login">'+visual+'<Card>');fs.writeFileSync(p,s);

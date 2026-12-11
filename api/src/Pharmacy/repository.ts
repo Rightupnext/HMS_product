@@ -1,0 +1,9 @@
+import {prisma,Prisma} from '../Database/prisma.js';
+export type Transaction=Prisma.TransactionClient;
+export const repository={
+ transaction:<T>(fn:(tx:Transaction)=>Promise<T>)=>prisma.$transaction(fn,{isolationLevel:'Serializable',timeout:15000}),
+ async snapshot(){const [masters,purchases,batches,invoices,receipts,discrepancies,operations,prescriptionsRow,movements]=await Promise.all([prisma.pharmacyMaster.findMany({orderBy:{name:'asc'}}),prisma.pharmacyPurchase.findMany({orderBy:{updatedAt:'desc'}}),prisma.pharmacyBatch.findMany(),prisma.pharmacyInvoice.findMany({select:{id:true,purchaseId:true,fileName:true,mime:true,data:true,status:true,revision:true,invoiceNumber:true,createdAt:true},orderBy:{createdAt:'desc'}}),prisma.pharmacyGoodsReceipt.findMany({orderBy:{updatedAt:'desc'}}),prisma.pharmacyDiscrepancy.findMany({orderBy:{updatedAt:'desc'}}),prisma.pharmacyOperation.findMany({orderBy:{updatedAt:'desc'}}),prisma.clinicalDataset.findUnique({where:{kind:'prescriptions'}}),prisma.pharmacyStockMovement.findMany({orderBy:{createdAt:'desc'},take:2000})]);const prescriptions=Array.isArray(prescriptionsRow?.payload)?(prescriptionsRow!.payload as any[]).filter(p=>p.status==='Authorised').map(p=>({id:p.id,patientId:p.patientId,encounterId:p.encounterId,status:p.status,date:p.date,authorisedAt:p.authorisedAt,items:p.items,doctor:p.authorisedBy??p.doctor??p.prescriber??'Doctor'})):[];return {masters,purchases,batches,invoices,receipts,discrepancies,operations,prescriptions,movements}},
+ audit:(tx:Transaction,recordId:string,actorId:string,action:string,payload:unknown)=>tx.pharmacyAudit.create({data:{recordId,actorId,action,payload:JSON.parse(JSON.stringify(payload))}}),
+ file:(id:string)=>prisma.pharmacyInvoice.findUniqueOrThrow({where:{id}}),
+ history:(recordId:string)=>prisma.pharmacyAudit.findMany({where:{recordId},orderBy:{createdAt:'desc'}})
+};
